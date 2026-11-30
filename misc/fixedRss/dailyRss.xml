@@ -6,6 +6,88 @@
     <atom:link href="https://tien-kou-kari.github.io/rss?feedTitle=Tien-kou+Daily&amp;periodType=fixedMinutes&amp;periodNumParam=1440&amp;periodDateParam=2000-01-01T06%3A30%3A00%2B08%3A00&amp;spec=flow&amp;isStaticGen302Target=1" rel="self" type="application/rss+xml" />
     <description>Tien-kou Daily No Tags: Noise, Silence Ancestors: misc/, SlipBox/, TheDesk/</description>
       <item>
+        <title>Tien-kou Daily 2026-11-30T06:30:00+08:00</title>
+        <link>https://tien-kou-kari.github.io</link>
+        <guid isPermaLink="false">tien-kou-https://tien-kou-kari.github.io/-e1-fixedMinutes-2026-11-30T06:30:00+08:00</guid>
+        <pubDate>Mon, 30 Nov 2026 06:30:00 +0800</pubDate>
+        <description><![CDATA[
+<div class="one-in-seq-wrapper">
+    <div class="one-in-seq asset-info-line"><a target="_blank" class="secondary" href="https://tien-kou-kari.github.io/misc/tg/2026-11-30">misc/tg/2026-11-30</a> / <a href="https://tien-kou-kari.github.io/misc/tg/2026-11-30/2026-11-30_22.38.27">2026-11-30_22.38.27</a> <span>2026-11-30 22:38:27 UTC+8</span></div>
+    <div class="one-in-seq principal-content">
+<div class="lang-wrapper" lang="zh-Hans">
+
+  <div class="tg-wrapper-layout">
+    <div class="tg-wrapper-layout tg-wrapper-brief"><div class="tg-wrapper-layout tg-wrapper-brief"><div class="badge" style="display: inline-block; font-weight: bold;">
+[[Telegram]]
+</div>
+
+    </div></div>
+    <div class="tg-wrapper-layout tg-wrapper-body"><div class="tg-wrapper-layout tg-wrapper-body"><a target="_blank" href="https://t.me/solidot" title="Telegram PeerChannel handle: solidot" data-title="tg:solidot">Solidot</a>
+
+    <span class="tg-timestamp">2026-11-30T15:50:18+08:00</span>
+
+    <div class="tg-white-space-preserve white-space-preserve tg-msg"><a href="https://www.solidot.org/story?sid=86025"><b>B 站网友发现技嘉应用导致游戏性能下降，技嘉已解雇开发团队</b></a>
+
+2026-11-30 14:51 by 拥王者的女儿
+
+B 站网友团队发现技嘉控制中心应用（Gigabyte Control Center 或 GCC）会导致技嘉英伟达显卡的游戏性能下降。网友团队发现卡顿问题与 GCC 软件实现的 RGB 灯效同步发生。问题是在英伟达驱动 Nvidia Game Ready Driver 595.71 释出后出现的，该版本驱动修复了游戏《The Ascent》中的一个问题，但也干扰了 GCC 控制 RGB 灯效的 GPU MCU 通信管线。网友团队利用 AI 工具对 GCC 应用进行了逆向工程，开发出一种迂回方案，成功解决了主显卡驱动与 RGB 灯效控制之间的冲突。当该团队将问题及其解决方案反馈给技嘉中国时，对方回复称由于 GCC 收到的投诉实在太多，技嘉已开除了整个 GCC 开发团队。
+
+<a href="https://www.tomshardware.com/pc-components/gpu-drivers/bilibili-creator-proves-gigabyte-gpu-rgb-effects-cause-gaming-performance-drops-gigabyte-china-allegedly-told-investigators-it-fired-the-entire-gcc-team">https://www.tomshardware.com/pc-components/gpu-drivers/bilibili-creator-proves-gigabyte-gpu-rgb-effects-cause-gaming-performance-drops-gigabyte-china-allegedly-told-investigators-it-fired-the-entire-gcc-team</a>
+
+#Bug</div>
+    </div></div>
+  </div>
+
+
+</div>
+</div>
+</div>
+
+<hr class="sep-in-seq"><div class="one-in-seq-wrapper">
+    <div class="one-in-seq asset-info-line"><a target="_blank" class="secondary" href="https://tien-kou-kari.github.io/SlipBox">SlipBox</a> / <a href="https://tien-kou-kari.github.io/SlipBox/2026-11-30_19.52.31">2026-11-30_19.52.31</a> <span>2026-11-30 19:52:31 UTC+8</span></div>
+    <div class="one-in-seq principal-content">
+<div class="lang-wrapper" lang="zh-Hans"><p>Underrated reasons to be thankful VI <a href="https://dynomight.net/thanks-6/" target="_blank">https://dynomight.net/thanks-6/</a></p>
+<p><a  target="_blank" href="https://tien-kou-kari.github.io/tag/FromHn" class="tag">#FromHn</a> 太酷的没用nerd知识（再次）大串烧时刻啦</p>
+
+
+</div>
+</div>
+</div>
+
+<hr class="sep-in-seq"><div class="one-in-seq-wrapper">
+    <div class="one-in-seq asset-info-line"><a target="_blank" class="secondary" href="https://tien-kou-kari.github.io/SlipBox">SlipBox</a> / <a href="https://tien-kou-kari.github.io/SlipBox/2026-11-30_18.22.23">2026-11-30_18.22.23</a> <span>2026-11-30 18:22:23 UTC+8</span></div>
+    <div class="one-in-seq principal-content">
+<div class="lang-wrapper" lang="zh-Hans">
+    <div>
+      <span class="tag-wrapper"><a target="_blank" class="tag-link" href="https://tien-kou-kari.github.io/tag/tk%E6%BC%94%E8%BF%9B">#tk演进</a></span>
+    </div><p>纯Telegram pub（不转发）发布消息？（Telegram作为tksend的入口之一。）</p>
+
+
+</div>
+</div>
+</div>
+
+<hr class="sep-in-seq"><div class="one-in-seq-wrapper">
+    <div class="one-in-seq asset-info-line"><a target="_blank" class="secondary" href="https://tien-kou-kari.github.io/SlipBox">SlipBox</a> / <a href="https://tien-kou-kari.github.io/SlipBox/2026-11-30_18.20.33">2026-11-30_18.20.33</a> <span>2026-11-30 18:20:33 UTC+8</span></div>
+    <div class="one-in-seq principal-content">
+<div class="lang-wrapper" lang="zh-Hans"><p>159. 对数学家邓煜的3小时访谈：你会是最后的“纯人类”菲尔兹奖得主吗？我想恐怕是的 - 张小珺Jùn｜商业访谈录 <a href="https://podcasts.apple.com/za/podcast/159-%E5%AF%B9%E6%95%B0%E5%AD%A6%E5%AE%B6%E9%82%93%E7%85%9C%E7%9A%843%E5%B0%8F%E6%97%B6%E8%AE%BF%E8%B0%88-%E4%BD%A0%E4%BC%9A%E6%98%AF%E6%9C%80%E5%90%8E%E7%9A%84-%E7%BA%AF%E4%BA%BA%E7%B1%BB-%E8%8F%B2%E5%B0%94%E5%85%B9%E5%A5%96%E5%BE%97%E4%B8%BB%E5%90%97-%E6%88%91%E6%83%B3%E6%81%90%E6%80%95%E6%98%AF%E7%9A%84/id1634356920" target="_blank">https://podcasts.apple.com/za/podcast/159-对数学家邓煜的3小时访谈-你会是最后的-纯人类-菲尔兹奖得主吗-我想恐怕是的/id1634356920</a></p>
+<blockquote>
+<p>大家在猜，你桌面那几张白纸下面，是不是藏了什么神秘的鼠标垫？</p>
+<p>没有没有，那就是一张纸。</p>
+<p>如果你给自己设计一个二次元形象，会是什么样的？</p>
+<p>怎么说？…偏黑长直大姐姐。^.^</p>
+<p>为什么你说“愿龙莲结婚”？</p>
+<p>就是希望他们结婚啊，你难道不希望你CP结婚吗？</p>
+</blockquote>
+
+
+</div>
+</div>
+</div>
+
+        ]]></description>
+      </item>
+      <item>
         <title>Tien-kou Daily 2026-11-28T06:30:00+08:00</title>
         <link>https://tien-kou-kari.github.io</link>
         <guid isPermaLink="false">tien-kou-https://tien-kou-kari.github.io/-e1-fixedMinutes-2026-11-28T06:30:00+08:00</guid>
@@ -544,80 +626,6 @@ Yes, that is how most functional organizations operate.</p>
 </blockquote>
 <p><a href="https://news.ycombinator.com/item?id=50579331" target="_blank">https://news.ycombinator.com/item?id=50579331</a></p>
 <p><a  target="_blank" href="https://tien-kou-kari.github.io/tag/FromHn" class="tag">#FromHn</a></p>
-
-
-</div>
-</div>
-</div>
-
-        ]]></description>
-      </item>
-      <item>
-        <title>Tien-kou Daily 2026-11-20T06:30:00+08:00</title>
-        <link>https://tien-kou-kari.github.io</link>
-        <guid isPermaLink="false">tien-kou-https://tien-kou-kari.github.io/-e1-fixedMinutes-2026-11-20T06:30:00+08:00</guid>
-        <pubDate>Fri, 20 Nov 2026 06:30:00 +0800</pubDate>
-        <description><![CDATA[
-<div class="one-in-seq-wrapper">
-    <div class="one-in-seq asset-info-line"><a target="_blank" class="secondary" href="https://tien-kou-kari.github.io/misc/tg/2026-11-21">misc/tg/2026-11-21</a> / <a href="https://tien-kou-kari.github.io/misc/tg/2026-11-21/2026-11-21_00.43.02">2026-11-21_00.43.02</a> <span>2026-11-21 00:43:02 UTC+8</span></div>
-    <div class="one-in-seq principal-content">
-<div class="lang-wrapper" lang="zh-Hans"><p>LiberNT: An AI-Fueled Fork Of ReactOS Focused On Windows 11 Compatibility</p>
-
-
-  <div class="tg-wrapper-layout">
-    <div class="tg-wrapper-layout tg-wrapper-brief"><div class="tg-wrapper-layout tg-wrapper-brief"><div class="badge" style="display: inline-block; font-weight: bold;">
-[[Telegram]]
-</div>
-
-    </div></div>
-    <div class="tg-wrapper-layout tg-wrapper-body"><div class="tg-wrapper-layout tg-wrapper-body"><a target="_blank" href="https://t.me/plumzme" title="Telegram PeerChannel handle: plumzme" data-title="tg:plumzme">普拉姆的胡言乱语</a>
-
-    <span class="tg-timestamp">2026-11-20T11:35:52+08:00</span>
-
-    <div class="tg-white-space-preserve white-space-preserve tg-msg"><a href="https://www.phoronix.com/news/LiberNT">https://www.phoronix.com/news/LiberNT</a>
-要不你们搞个精简版的环境专门玩黄油吧</div>
-      
-        <div class="tg-websummary-layout"><div class="tg-websummary-layout"><div class="tg-websummary-layout">
-          <a target="_blank" href="https://phoronix.com/news/LiberNT">Phoronix</a>
-          <h6>LiberNT: An AI-Fueled Fork Of ReactOS Focused On Windows 11 Compatibility</h6>
-          <p>While the ReactOS project has been enjoying nice conventional progress this year from initial USB 3.0 driver support to improved DirectX support, there is now a new project called LiberNT that is forked from the ReactOS codebase and leveraging AI to quickly iterate on it with a goal of Windows 11 compatibility.</p>
-            <img loading="lazy" class="tg-img tg-photo" src="https://tien-kou-kari.github.io/misc/tg/media/m-6051978983496159498.png" title="Telegram wepbage media id 6051978983496159498" alt="A picture related to current telegram webpage message. No more alt detail for now." />
-        </div></div></div>
-    </div></div>
-  </div>
-
-
-</div>
-</div>
-</div>
-
-<hr class="sep-in-seq"><div class="one-in-seq-wrapper">
-    <div class="one-in-seq asset-info-line"><a target="_blank" class="secondary" href="https://tien-kou-kari.github.io/misc/tg/2026-11-20">misc/tg/2026-11-20</a> / <a href="https://tien-kou-kari.github.io/misc/tg/2026-11-20/2026-11-20_22.36.05">2026-11-20_22.36.05</a> <span>2026-11-20 22:36:05 UTC+8</span></div>
-    <div class="one-in-seq principal-content">
-<div class="lang-wrapper" lang="zh-Hans"><p>草，真行啊</p>
-
-
-  <div class="tg-wrapper-layout">
-    <div class="tg-wrapper-layout tg-wrapper-brief"><div class="tg-wrapper-layout tg-wrapper-brief"><div class="badge" style="display: inline-block; font-weight: bold;">
-[[Telegram]]
-</div>
-
-    </div></div>
-    <div class="tg-wrapper-layout tg-wrapper-body"><div class="tg-wrapper-layout tg-wrapper-body">卓明谷电报协会（2群）
-    <div class="tg-msg-source-lv2">
-      <span class="tg-msg-source-lv2-explain">Forwarded from </span><a target="_blank" href="https://t.me/parsehubot" title="Telegram PeerUser handle: parsehubot" data-title="tg:parsehubot">聚合解析姬</a>
-    </div>
-
-    <span class="tg-timestamp">2026-11-20T22:35:45+08:00</span>
-
-    <div class="tg-white-space-preserve white-space-preserve tg-msg">A/已经把封号达到最高境界了 目前实现了在账号还没创建的情况下就可以把账号封禁
-
-别人家还在训练AGI Anthropic正在预测未来
-
-<b>▎</b><a href="https://x.com/zane_os/status/2123351143640404063"><b>Source</b></a></div>
-      <img loading="lazy" class="tg-img tg-photo" src="https://tien-kou-kari.github.io/misc/tg/media/m-6339065266259563629.png" title="Telegram media id 6339065266259563629" alt="A picture from Telegram, related to current message. No more alt detail for now." />
-    </div></div>
-  </div>
 
 
 </div>
