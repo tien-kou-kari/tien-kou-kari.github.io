@@ -325,3 +325,5 @@ Related: https://www.threads.com/@hmtwinter/post/DdkfXMpmqY0/
 > 为什么你说“愿龙莲结婚”？
 > 
 > 就是希望他们结婚啊，你难道不希望你CP结婚吗？
+
+2026-11-30 18:22:23 #tk演进 纯Telegram pub（不转发）发布消息？（Telegram作为tksend的入口之一。）
