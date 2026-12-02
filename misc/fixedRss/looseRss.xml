@@ -6,6 +6,135 @@
     <atom:link href="https://tien-kou-kari.github.io/rss?periodType=loose&amp;spec=flow&amp;isStaticGen302Target=1" rel="self" type="application/rss+xml" />
     <description>Tien-kou No Tags: Noise, Silence Ancestors: misc/, SlipBox/, TheDesk/</description>
       <item>
+        <title>Tien-kou - 2026-12-02_22.15.05</title>
+        <link>https://tien-kou-kari.github.io/misc/tg/2026-12-02/2026-12-02_22.15.05</link>
+        <guid isPermaLink="false">tien-kou-https://tien-kou-kari.github.io/-e1-guarded/misc/tg/2026-12-02/2026-12-02_22.15.05</guid>
+        <pubDate>Wed, 02 Dec 2026 22:15:05 +0800</pubDate>
+        <description><![CDATA[
+
+
+<div class="sole-content-wrapper">
+  <div class="principal-content">
+<div class="lang-wrapper" lang="zh-Hans">
+
+  <div class="tg-wrapper-layout">
+    <div class="tg-wrapper-layout tg-wrapper-brief"><div class="tg-wrapper-layout tg-wrapper-brief"><div class="badge" style="display: inline-block; font-weight: bold;">
+[[Telegram]]
+</div>
+
+    </div></div>
+    <div class="tg-wrapper-layout tg-wrapper-body"><div class="tg-wrapper-layout tg-wrapper-body"><a target="_blank" href="https://t.me/laozhoubuluo_opcenter" title="Telegram PeerChannel handle: laozhoubuluo_opcenter" data-title="tg:laozhoubuluo_opcenter">老周部落运营中心</a>
+
+    <span class="tg-timestamp">2026-12-02T21:16:14+08:00</span>
+
+    <div class="tg-white-space-preserve white-space-preserve tg-msg"><a href="https://telegra.ph/lifcc-mylifcc-on-X-12-02">lifcc (@mylifcc) on X</a>
+from <a href="https://x.com/mylifcc/status/2127901557316563394">x.com</a></div>
+      
+        <div class="tg-websummary-layout"><div class="tg-websummary-layout"><div class="tg-websummary-layout">
+          <a target="_blank" href="https://telegra.ph/lifcc-mylifcc-on-X-12-02">Telegraph</a>
+          <h6>lifcc (@mylifcc) on X</h6>
+          <p>lifcc on X: &#34;独立安全研究员 Hanno Böck 在 Openwall oss-security 邮件列表公开发信，点名质疑 Ubuntu 近期对 Linux 内核高危漏洞的修复速度已经严重滞后于其他主流发行版。 他在邮件中列出了三个非常刺眼的内核漏洞时间线对比： • NoisyTCP（CVE-2026-99288）：Linux 内核 TCP 协议栈的远程内存损坏漏洞，细节于 11 月 16 日公开。Debian、Alpine 等发行版在漏洞解禁当天就已经推送了修复补丁；而直到 9 天后（11 月 25 日），Ubuntu 官方安全页上依然没有发布任何可用修复。 • AMD KVM 宿主机逃逸（CVE-2026-99312）：11 月 18 日公开的虚拟化层逃逸漏洞，整整一周过去，Ubuntu 同样处于无补丁状态。 • CVE-2026-98432（CVSS 9․8 远程 Root 漏洞）：此前另一个潜伏自 2016 年的内核 TCP 远程提权漏洞，由志愿者维护的 Debian 在 10 月 16 日当天完成修复，而主打付费企业安全订阅（Ubuntu Pro）的 Canonical 却拖了 整整两周以上 才出补丁，期间 GreyNoise 已经监测到针对在野设备的攻击利用，逼得不少运维人员不得不写博客吐槽并临时关停 Ubuntu 公网节点。 为什么唯独 Ubuntu 的内核补丁卡得这么厉害？Hanno Böck 指出了底层维护策略的分叉：在当时的 Debian Stable 上，内核版本是 6․12․118+deb13，直接紧跟 kernel․org 官方维护的 LTS 长期支持分支；而最新的 Ubuntu LTS 跑的却是 7․0․0-44——Canonical 没有直接采用上游现成的 LTS 内核树，而是自己维护一套冻结在大版本上的发行版内核，试图靠人工将安全补丁一个个反向移植（Backport）回来。正如内核稳定分支维护者曾警告过的，面对如今海量的内核 CVE，脱离上游 LTS 主线去搞手工 Cherry-pick 既容易漏掉隐式依赖，又会在回归测试上拖垮响应周期。 在 HN 的 260 多条讨论里，不少生产环境运维工程师表示，叠加此前强推 Snap 包与 sudo-rs 仓促回滚留下的阴影，他们已经开始将线上基础容器镜像和通用 Linux VM 从 Ubuntu 批量迁回 Debian 或…</p>
+        </div></div></div>
+    </div></div>
+  </div>
+
+
+</div>
+
+  </div>
+</div>
+        ]]></description>
+      </item>
+      <item>
+        <title>Tien-kou - 2026-12-02_22.13.03</title>
+        <link>https://tien-kou-kari.github.io/misc/tg/2026-12-02/2026-12-02_22.13.03</link>
+        <guid isPermaLink="false">tien-kou-https://tien-kou-kari.github.io/-e1-guarded/misc/tg/2026-12-02/2026-12-02_22.13.03</guid>
+        <pubDate>Wed, 02 Dec 2026 22:13:03 +0800</pubDate>
+        <description><![CDATA[
+
+
+<div class="sole-content-wrapper">
+  <div class="principal-content">
+<div class="lang-wrapper" lang="zh-Hans">
+    <div>
+      <span class="tag-wrapper"><a target="_blank" class="tag-link" href="https://tien-kou-kari.github.io/tag/ReadItLater">#ReadItLater</a></span>
+    </div>
+
+  <div class="tg-wrapper-layout">
+    <div class="tg-wrapper-layout tg-wrapper-brief"><div class="tg-wrapper-layout tg-wrapper-brief"><div class="badge" style="display: inline-block; font-weight: bold;">
+[[Telegram]]
+</div>
+
+    </div></div>
+    <div class="tg-wrapper-layout tg-wrapper-body"><div class="tg-wrapper-layout tg-wrapper-body"><a target="_blank" href="https://t.me/luolingow" title="Telegram PeerChannel handle: luolingow" data-title="tg:luolingow">洛灵国</a>
+
+    <span class="tg-timestamp">2026-12-02T20:21:03+08:00</span>
+
+    <div class="tg-white-space-preserve white-space-preserve tg-msg">昨天晚上和 @ayakaneko 吃饭时，从模型自迭代聊到了软件的终局：当 Coding Agent 可以在一晚上复刻一个软件，甚至连数据都可以合成时，我们还有必要做这样的软件吗？
+
+写了篇博客分享，如果大家喜欢这种对谈风格的，我们后续也会考虑做成文字播客的形式持续和大家分享 AI 时代的思维碰撞❤️
+
+<a href="https://blog.luoling.moe/2026/12/02/when-software-can-be-cloned-overnight/">https://blog.luoling.moe/2026/12/02/when-software-can-be-cloned-overnight/</a></div>
+      
+        <div class="tg-websummary-layout"><div class="tg-websummary-layout"><div class="tg-websummary-layout">
+          <a target="_blank" href="https://blog.luoling.moe/2026/12/02/when-software-can-be-cloned-overnight">RainbowBird&#39;s Blog</a>
+          <h6>当软件可以被一夜复刻，我们还应该做什么？</h6>
+          <p>今天晚上和 Neko 吃饭时，从模型自迭代聊到了软件的终局：当 Coding Agent 可以在一晚上复刻一个软件，甚至连数据都可以合成时，我们还有必要做这样的软件吗？</p>
+            <img loading="lazy" class="tg-img tg-photo" src="https://tien-kou-kari.github.io/misc/tg/media/m-5801848858500337905.png" title="Telegram wepbage media id 5801848858500337905" alt="A picture related to current telegram webpage message. No more alt detail for now." />
+        </div></div></div>
+    </div></div>
+  </div>
+
+
+</div>
+
+  </div>
+</div>
+        ]]></description>
+      </item>
+      <item>
+        <title>Tien-kou - 2026-12-02_22.11.10</title>
+        <link>https://tien-kou-kari.github.io/misc/tg/2026-12-02/2026-12-02_22.11.10</link>
+        <guid isPermaLink="false">tien-kou-https://tien-kou-kari.github.io/-e1-guarded/misc/tg/2026-12-02/2026-12-02_22.11.10</guid>
+        <pubDate>Wed, 02 Dec 2026 22:11:10 +0800</pubDate>
+        <description><![CDATA[
+
+
+<div class="sole-content-wrapper">
+  <div class="principal-content">
+<div class="lang-wrapper" lang="zh-Hans"><p>..</p>
+
+
+  <div class="tg-wrapper-layout">
+    <div class="tg-wrapper-layout tg-wrapper-brief"><div class="tg-wrapper-layout tg-wrapper-brief"><div class="badge" style="display: inline-block; font-weight: bold;">
+[[Telegram]]
+</div>
+
+    </div></div>
+    <div class="tg-wrapper-layout tg-wrapper-body"><div class="tg-wrapper-layout tg-wrapper-body"><a target="_blank" href="https://t.me/batkizc" title="Telegram PeerChannel handle: batkizc" data-title="tg:batkizc">not b@tk1z</a>
+
+    <span class="tg-timestamp">2026-12-02T21:58:09+08:00</span>
+
+    <div class="tg-white-space-preserve white-space-preserve tg-msg"><a href="https://ohadravid.github.io/posts/2026-11-list-of-slop/">https://ohadravid.github.io/posts/2026-11-list-of-slop/</a></div>
+      
+        <div class="tg-websummary-layout"><div class="tg-websummary-layout"><div class="tg-websummary-layout">
+          <a target="_blank" href="https://ohadravid.github.io/posts/2026-11-list-of-slop">ohadravid.github.io</a>
+          <h6>The Big List of Slop</h6>
+          <p>Slop: code (or any writing) that is statistically likely but provides no value.
+Of course, LLMs generate more slop than humans by design[citation needed], …</p>
+            <img loading="lazy" class="tg-img tg-photo" src="https://tien-kou-kari.github.io/misc/tg/media/m-5795138599165563010.png" title="Telegram wepbage media id 5795138599165563010" alt="A picture related to current telegram webpage message. No more alt detail for now." />
+        </div></div></div>
+    </div></div>
+  </div>
+
+
+</div>
+
+  </div>
+</div>
+        ]]></description>
+      </item>
+      <item>
         <title>Tien-kou - 2026-12-01_12.57.26</title>
         <link>https://tien-kou-kari.github.io/misc/tg/2026-12-01/2026-12-01_12.57.26</link>
         <guid isPermaLink="false">tien-kou-https://tien-kou-kari.github.io/-e1-guarded/misc/tg/2026-12-01/2026-12-01_12.57.26</guid>
@@ -225,97 +354,6 @@ B 站网友团队发现技嘉控制中心应用（Gigabyte Control Center 或 GC
   <div class="principal-content">
 <div class="lang-wrapper" lang="zh-Hans"><p>Underrated reasons to be thankful VI <a href="https://dynomight.net/thanks-6/" target="_blank">https://dynomight.net/thanks-6/</a></p>
 <p><a  target="_blank" href="https://tien-kou-kari.github.io/tag/FromHn" class="tag">#FromHn</a> 太酷的没用nerd知识（再次）大串烧时刻啦</p>
-
-
-</div>
-
-  </div>
-</div>
-        ]]></description>
-      </item>
-      <item>
-        <title>Tien-kou - 2026-11-30_18.22.23</title>
-        <link>https://tien-kou-kari.github.io/SlipBox/2026-11-30_18.22.23</link>
-        <guid isPermaLink="false">tien-kou-https://tien-kou-kari.github.io/-e1-guarded/SlipBox/2026-11-30_18.22.23</guid>
-        <pubDate>Mon, 30 Nov 2026 18:22:23 +0800</pubDate>
-        <description><![CDATA[
-
-
-<div class="sole-content-wrapper">
-  <div class="principal-content">
-<div class="lang-wrapper" lang="zh-Hans">
-    <div>
-      <span class="tag-wrapper"><a target="_blank" class="tag-link" href="https://tien-kou-kari.github.io/tag/tk%E6%BC%94%E8%BF%9B">#tk演进</a></span>
-    </div><p>纯Telegram pub（不转发）发布消息？（Telegram作为tksend的入口之一。）</p>
-
-
-</div>
-
-  </div>
-</div>
-        ]]></description>
-      </item>
-      <item>
-        <title>Tien-kou - 2026-11-30_18.20.33</title>
-        <link>https://tien-kou-kari.github.io/SlipBox/2026-11-30_18.20.33</link>
-        <guid isPermaLink="false">tien-kou-https://tien-kou-kari.github.io/-e1-guarded/SlipBox/2026-11-30_18.20.33</guid>
-        <pubDate>Mon, 30 Nov 2026 18:20:33 +0800</pubDate>
-        <description><![CDATA[
-
-
-<div class="sole-content-wrapper">
-  <div class="principal-content">
-<div class="lang-wrapper" lang="zh-Hans"><p>159. 对数学家邓煜的3小时访谈：你会是最后的“纯人类”菲尔兹奖得主吗？我想恐怕是的 - 张小珺Jùn｜商业访谈录 <a href="https://podcasts.apple.com/za/podcast/159-%E5%AF%B9%E6%95%B0%E5%AD%A6%E5%AE%B6%E9%82%93%E7%85%9C%E7%9A%843%E5%B0%8F%E6%97%B6%E8%AE%BF%E8%B0%88-%E4%BD%A0%E4%BC%9A%E6%98%AF%E6%9C%80%E5%90%8E%E7%9A%84-%E7%BA%AF%E4%BA%BA%E7%B1%BB-%E8%8F%B2%E5%B0%94%E5%85%B9%E5%A5%96%E5%BE%97%E4%B8%BB%E5%90%97-%E6%88%91%E6%83%B3%E6%81%90%E6%80%95%E6%98%AF%E7%9A%84/id1634356920" target="_blank">https://podcasts.apple.com/za/podcast/159-对数学家邓煜的3小时访谈-你会是最后的-纯人类-菲尔兹奖得主吗-我想恐怕是的/id1634356920</a></p>
-<blockquote>
-<p>大家在猜，你桌面那几张白纸下面，是不是藏了什么神秘的鼠标垫？</p>
-<p>没有没有，那就是一张纸。</p>
-<p>如果你给自己设计一个二次元形象，会是什么样的？</p>
-<p>怎么说？…偏黑长直大姐姐。^.^</p>
-<p>为什么你说“愿龙莲结婚”？</p>
-<p>就是希望他们结婚啊，你难道不希望你CP结婚吗？</p>
-</blockquote>
-
-
-</div>
-
-  </div>
-</div>
-        ]]></description>
-      </item>
-      <item>
-        <title>Tien-kou - 2026-11-28_22.04.42</title>
-        <link>https://tien-kou-kari.github.io/misc/tg/2026-11-28/2026-11-28_22.04.42</link>
-        <guid isPermaLink="false">tien-kou-https://tien-kou-kari.github.io/-e1-guarded/misc/tg/2026-11-28/2026-11-28_22.04.42</guid>
-        <pubDate>Sat, 28 Nov 2026 22:04:42 +0800</pubDate>
-        <description><![CDATA[
-
-
-<div class="sole-content-wrapper">
-  <div class="principal-content">
-<div class="lang-wrapper" lang="zh-Hans">
-
-  <div class="tg-wrapper-layout">
-    <div class="tg-wrapper-layout tg-wrapper-brief"><div class="tg-wrapper-layout tg-wrapper-brief"><div class="badge" style="display: inline-block; font-weight: bold;">
-[[Telegram]]
-</div>
-
-    </div></div>
-    <div class="tg-wrapper-layout tg-wrapper-body"><div class="tg-wrapper-layout tg-wrapper-body"><a target="_blank" href="https://t.me/shiorimochi" title="Telegram PeerChannel handle: shiorimochi" data-title="tg:shiorimochi">椞栞集</a>
-
-    <span class="tg-timestamp">2026-11-28T13:09:04+08:00</span>
-
-    <div class="tg-white-space-preserve white-space-preserve tg-msg"><a href="https://github.com/netchx/netch/releases/tag/2.0.0">https://github.com/netchx/netch/releases/tag/2.0.0</a>
-Aufersteh'n!</div>
-      
-        <div class="tg-websummary-layout"><div class="tg-websummary-layout"><div class="tg-websummary-layout">
-          <a target="_blank" href="https://github.com/netchx/netch/releases/tag/2.0.0">GitHub</a>
-          <h6>Release 2.0.0 · netchx/netch</h6>
-          <p>NoteNetch 2.0.0 是基于 WinUI 3 与 .NET 10 全面重构的首个正式版本，面向 Windows 10 1809+ / Windows 11（x64）。采用单文件自包含便携包发布，无需再手动安装 .NET 运行库。
-Netch 2.0.0 is the first stable release of the WinUI 3 and .NET 10 rewrite fo...</p>
-            <img loading="lazy" class="tg-img tg-photo" src="https://tien-kou-kari.github.io/misc/tg/media/m-5783833459263476054.png" title="Telegram wepbage media id 5783833459263476054" alt="A picture related to current telegram webpage message. No more alt detail for now." />
-        </div></div></div>
-    </div></div>
-  </div>
 
 
 </div>
