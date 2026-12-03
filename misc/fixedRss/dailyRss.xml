@@ -6,6 +6,69 @@
     <atom:link href="https://tien-kou-kari.github.io/rss?feedTitle=Tien-kou+Daily&amp;periodType=fixedMinutes&amp;periodNumParam=1440&amp;periodDateParam=2000-01-01T06%3A30%3A00%2B08%3A00&amp;spec=flow&amp;isStaticGen302Target=1" rel="self" type="application/rss+xml" />
     <description>Tien-kou Daily No Tags: Noise, Silence Ancestors: misc/, SlipBox/, TheDesk/</description>
       <item>
+        <title>Tien-kou Daily 2026-12-03T06:30:00+08:00</title>
+        <link>https://tien-kou-kari.github.io</link>
+        <guid isPermaLink="false">tien-kou-https://tien-kou-kari.github.io/-e1-fixedMinutes-2026-12-03T06:30:00+08:00</guid>
+        <pubDate>Thu, 03 Dec 2026 06:30:00 +0800</pubDate>
+        <description><![CDATA[
+<div class="one-in-seq-wrapper">
+    <div class="one-in-seq asset-info-line"><a target="_blank" class="secondary" href="https://tien-kou-kari.github.io/misc/tg/2026-12-03">misc/tg/2026-12-03</a> / <a href="https://tien-kou-kari.github.io/misc/tg/2026-12-03/2026-12-03_08.55.58">2026-12-03_08.55.58</a> <span>2026-12-03 08:55:58 UTC+8</span></div>
+    <div class="one-in-seq principal-content">
+<div class="lang-wrapper" lang="zh-Hans"><p>又在闹麻什么…</p>
+
+
+  <div class="tg-wrapper-layout">
+    <div class="tg-wrapper-layout tg-wrapper-brief"><div class="tg-wrapper-layout tg-wrapper-brief"><div class="badge" style="display: inline-block; font-weight: bold;">
+[[Telegram]]
+</div>
+
+    </div></div>
+    <div class="tg-wrapper-layout tg-wrapper-body"><div class="tg-wrapper-layout tg-wrapper-body"><a target="_blank" href="https://t.me/hatschannel" title="Telegram PeerChannel handle: hatschannel" data-title="tg:hatschannel">HAT&#39;s Public Channel | 🫪</a>
+
+    <span class="tg-timestamp">2026-12-03T05:40:28+08:00</span>
+
+    <div class="tg-white-space-preserve white-space-preserve tg-msg">⚠️ <b>NSA</b> (美国国家安全局) 发布紧急安全建议 PP-26-4956
+
+<blockquote expandable>TL;DR: 立即加速向后量子密码学（PQC）及 CNSA 2.0 安全算法协议过渡
+
+1. NSA 要求立即排查除 P-384/P-521 之外的椭圆曲线、EdDSA 以及基于配对的密码学算法 (P-256 &amp; Curve25519/X25519/Ed25519 很有可能已被攻破或安全性已大幅削弱)
+
+2. 但仍然允许 RSA 3096bit 或 P-384 加密算法被作为过渡期的根证书使用
+
+3. NSA 敦促<b>尽快迁移至</b> ML-KEM 或 ML-DSA 系列后量子算法、甚至放宽到此前 NSA 自己也一直不认可的 RFC 10024 (e.g. X25519MLKEM768) 混合方案</blockquote>
+
+你需要做的：
+
+<blockquote>1. (来自 Filippo 的提醒): 贵单位<b>必须在近期制定一份应急预案，以防针对 ECC 或 RSA 的攻击在未来几个月 (甚至几周) 内成为现实</b>
+
+2. 将所有网站的 TLS 密钥交换算法立即升级到 X25519MLKEM768
+
+3. 将贵单位的私有 PKI 升级到 ML-DSA (实在不行就 RSA 3072+ / P-384+)
+
+4. 随时准备好轮换你的 WebPKI 证书并更新你的 TLS/ACME 工具链，
+
+5. 将 OpenSSH 等 sshd 更新到最新版并尽快轮换为 ssh-mldsa44-ed25519 密钥</blockquote>
+
+NSA PP-26-4956 原文: <a href="https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF">https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF</a>
+
+Read more: <a href="https://words.filippo.io/nsa-advisory">https://words.filippo.io/nsa-advisory</a></div>
+      
+        <div class="tg-websummary-layout"><div class="tg-websummary-layout"><div class="tg-websummary-layout">
+          <a target="_blank" href="https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF"></a>
+          <h6></h6>
+          <p></p>
+        </div></div></div>
+    </div></div>
+  </div>
+
+
+</div>
+</div>
+</div>
+
+        ]]></description>
+      </item>
+      <item>
         <title>Tien-kou Daily 2026-12-02T06:30:00+08:00</title>
         <link>https://tien-kou-kari.github.io</link>
         <guid isPermaLink="false">tien-kou-https://tien-kou-kari.github.io/-e1-fixedMinutes-2026-12-02T06:30:00+08:00</guid>
@@ -552,139 +615,6 @@ Claude非常隐蔽的传入了让学习率下降100倍的参数，并改变验�
           <h6>Does P = NP? An AI agent fleet is attacking it, live</h6>
           <p>A coordinated AI agent fleet is attacking P vs NP in the open. Watch it live: every step, every refutation, every dead end is kept.</p>
             <img loading="lazy" class="tg-img tg-photo" src="https://tien-kou-kari.github.io/misc/tg/media/m-5779512550365008168.png" title="Telegram wepbage media id 5779512550365008168" alt="A picture related to current telegram webpage message. No more alt detail for now." />
-        </div></div></div>
-    </div></div>
-  </div>
-
-
-</div>
-</div>
-</div>
-
-        ]]></description>
-      </item>
-      <item>
-        <title>Tien-kou Daily 2026-11-23T06:30:00+08:00</title>
-        <link>https://tien-kou-kari.github.io</link>
-        <guid isPermaLink="false">tien-kou-https://tien-kou-kari.github.io/-e1-fixedMinutes-2026-11-23T06:30:00+08:00</guid>
-        <pubDate>Mon, 23 Nov 2026 06:30:00 +0800</pubDate>
-        <description><![CDATA[
-<div class="one-in-seq-wrapper">
-    <div class="one-in-seq asset-info-line"><a target="_blank" class="secondary" href="https://tien-kou-kari.github.io/misc/tg/2026-11-23">misc/tg/2026-11-23</a> / <a href="https://tien-kou-kari.github.io/misc/tg/2026-11-23/2026-11-23_22.11.33">2026-11-23_22.11.33</a> <span>2026-11-23 22:11:33 UTC+8</span></div>
-    <div class="one-in-seq principal-content">
-<div class="lang-wrapper" lang="zh-Hans"><p>川宝大手这一块</p>
-
-
-  <div class="tg-wrapper-layout">
-    <div class="tg-wrapper-layout tg-wrapper-brief"><div class="tg-wrapper-layout tg-wrapper-brief"><div class="badge" style="display: inline-block; font-weight: bold;">
-[[Telegram]]
-</div>
-
-    </div></div>
-    <div class="tg-wrapper-layout tg-wrapper-body"><div class="tg-wrapper-layout tg-wrapper-body"><a target="_blank" href="https://t.me/financial_express" title="Telegram PeerChannel handle: financial_express" data-title="tg:financial_express">财经慢报</a>
-
-    <span class="tg-timestamp">2026-11-23T21:58:23+08:00</span>
-
-    <div class="tg-white-space-preserve white-space-preserve tg-msg"><b>英伟达</b>：董事会收到来自美国政府高层的信息。</div>
-    </div></div>
-  </div>
-
-
-</div>
-</div>
-</div>
-
-<hr class="sep-in-seq"><div class="one-in-seq-wrapper">
-    <div class="one-in-seq asset-info-line"><a target="_blank" class="secondary" href="https://tien-kou-kari.github.io/misc/tg/2026-11-23">misc/tg/2026-11-23</a> / <a href="https://tien-kou-kari.github.io/misc/tg/2026-11-23/2026-11-23_22.09.47">2026-11-23_22.09.47</a> <span>2026-11-23 22:09:47 UTC+8</span></div>
-    <div class="one-in-seq principal-content">
-<div class="lang-wrapper" lang="zh-Hans">
-
-  <div class="tg-wrapper-layout">
-    <div class="tg-wrapper-layout tg-wrapper-brief"><div class="tg-wrapper-layout tg-wrapper-brief"><div class="badge" style="display: inline-block; font-weight: bold;">
-[[Telegram]]
-</div>
-
-    </div></div>
-    <div class="tg-wrapper-layout tg-wrapper-body"><div class="tg-wrapper-layout tg-wrapper-body">我喜欢你 (<span class="tg-author">baka</span>)
-
-    <span class="tg-timestamp">2026-11-23T22:09:16+08:00</span>
-
-    <div class="tg-white-space-preserve white-space-preserve tg-msg"><b>英伟达董事会恢复黄仁勋总裁、CEO及董事职务</b>
-
-英伟达宣布，经董事会一致投票，黄仁勋即日起恢复担任公司总裁、首席执行官及董事会成员。董事会表示，黄仁勋是领导公司的合适人选；代行CEO职务的首席财务官Colette Kress将继续担任CFO。
-
-此前，因黄仁勋被报道成为外国情报行动目标，董事会成立独立董事委员会展开调查，相关调查仍将继续，黄仁勋承诺全面配合。英伟达还将设立国家安全与出口管制委员会，并招聘首席合规官，以加强贸易合规和国家安全风险管理。
-
-- <a href="https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director">Nvidia</a></div>
-    </div></div>
-  </div>
-
-
-</div>
-</div>
-</div>
-
-<hr class="sep-in-seq"><div class="one-in-seq-wrapper">
-    <div class="one-in-seq asset-info-line"><a target="_blank" class="secondary" href="https://tien-kou-kari.github.io/misc/tg/2026-11-23">misc/tg/2026-11-23</a> / <a href="https://tien-kou-kari.github.io/misc/tg/2026-11-23/2026-11-23_20.48.41">2026-11-23_20.48.41</a> <span>2026-11-23 20:48:41 UTC+8</span></div>
-    <div class="one-in-seq principal-content">
-<div class="lang-wrapper" lang="zh-Hans"><p>草</p>
-
-
-  <div class="tg-wrapper-layout">
-    <div class="tg-wrapper-layout tg-wrapper-brief"><div class="tg-wrapper-layout tg-wrapper-brief"><div class="badge" style="display: inline-block; font-weight: bold;">
-[[Telegram]]
-</div>
-
-    </div></div>
-    <div class="tg-wrapper-layout tg-wrapper-body"><div class="tg-wrapper-layout tg-wrapper-body"><a target="_blank" href="https://t.me/ce_observe" title="Telegram PeerChannel handle: ce_observe" data-title="tg:ce_observe">每日消费电子观察</a> (<span class="tg-author">无羽の翼 (｢ • ̀ω•́ )｢</span>)
-
-    <span class="tg-timestamp">2026-11-23T16:56:51+08:00</span>
-
-    <div class="tg-white-space-preserve white-space-preserve tg-msg"><b>不让使用电子设备，小学生们开始在纸上追短剧了</b>
-<a href="https://t.me/iv?rhash=e79e233d455ce6&url=https%3A%2F%2Fwww.3dmgame.com%2Foriginal%2F3746607.html">‎</a><a href="https://www.3dmgame.com/original/3746607.html">https://www.3dmgame.com</a>/~
-
-一代人有一代人的小人书</div>
-      
-        <div class="tg-websummary-layout"><div class="tg-websummary-layout"><div class="tg-websummary-layout">
-          <a target="_blank" href="https://t.me/iv?rhash=e79e233d455ce6&amp;url=https%3A%2F%2Fwww.3dmgame.com%2Foriginal%2F3746607.html">3DMGAME</a>
-          <h6>继纸质抖音后，小学生们开始在纸上追短剧了</h6>
-          <p>我重生了。上一世，极端太阳风暴席卷地球，全球电子设备遭受重创，人类无法收看短剧，San值暴减。这一世，我一定要让短剧脱离载体限制，在无法使用电子设备的极端环境下囤积居奇。</p>
-            <img loading="lazy" class="tg-img tg-photo" src="https://tien-kou-kari.github.io/misc/tg/media/m-5775174856734347366.png" title="Telegram wepbage media id 5775174856734347366" alt="A picture related to current telegram webpage message. No more alt detail for now." />
-        </div></div></div>
-    </div></div>
-  </div>
-
-
-</div>
-</div>
-</div>
-
-<hr class="sep-in-seq"><div class="one-in-seq-wrapper">
-    <div class="one-in-seq asset-info-line"><a target="_blank" class="secondary" href="https://tien-kou-kari.github.io/misc/tg/2026-11-23">misc/tg/2026-11-23</a> / <a href="https://tien-kou-kari.github.io/misc/tg/2026-11-23/2026-11-23_20.27.32">2026-11-23_20.27.32</a> <span>2026-11-23 20:27:32 UTC+8</span></div>
-    <div class="one-in-seq principal-content">
-<div class="lang-wrapper" lang="zh-Hans">
-
-  <div class="tg-wrapper-layout">
-    <div class="tg-wrapper-layout tg-wrapper-brief"><div class="tg-wrapper-layout tg-wrapper-brief"><div class="badge" style="display: inline-block; font-weight: bold;">
-[[Telegram]]
-</div>
-
-    </div></div>
-    <div class="tg-wrapper-layout tg-wrapper-body"><div class="tg-wrapper-layout tg-wrapper-body"><a target="_blank" href="https://t.me/jisfw" title="Telegram PeerChannel handle: jisfw" data-title="tg:jisfw">〄FW</a>
-    <div class="tg-msg-source-lv2">
-      <span class="tg-msg-source-lv2-explain">Forwarded from </span>
-          Yuuko Mizutake
-    </div>
-
-    <span class="tg-timestamp">2026-11-23T09:11:40+08:00</span>
-
-    <div class="tg-white-space-preserve white-space-preserve tg-msg"><a href="https://pbs.twimg.com/media/HXsmiGMa4AAIQpJ?format=jpg&name=large">https://pbs.twimg.com/media/HXsmiGMa4AAIQpJ?format=jpg&amp;name=large</a></div>
-      
-        <div class="tg-websummary-layout"><div class="tg-websummary-layout"><div class="tg-websummary-layout">
-          <a target="_blank" href="https://pbs.twimg.com/media/HXsmiGMa4AAIQpJ?format=jpg&amp;name=large"></a>
-          <h6></h6>
-          <p></p>
-            <img loading="lazy" class="tg-img tg-photo" src="https://tien-kou-kari.github.io/misc/tg/media/m-5772576113757458580.png" title="Telegram wepbage media id 5772576113757458580" alt="A picture related to current telegram webpage message. No more alt detail for now." />
         </div></div></div>
     </div></div>
   </div>
