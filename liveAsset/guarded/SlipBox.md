@@ -331,3 +331,7 @@ Related: https://www.threads.com/@hmtwinter/post/DdkfXMpmqY0/
 2026-11-30 19:52:31 Underrated reasons to be thankful VI https://dynomight.net/thanks-6/
 
 #fhn 太酷的没用nerd知识（再次）大串烧时刻啦
+
+2026-12-05 20:54:13 Attention Costs $100k https://tornikeo.com/your-attention-costs-100k/
+
+#fhn AI炒作明码标价
