@@ -339,3 +339,20 @@ Related: https://www.threads.com/@hmtwinter/post/DdkfXMpmqY0/
 2026-12-06 10:35:23 I'm Archiving the GTK Bindings - https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601
 
 #fhn GenAI带来的便利对开发者心态和偏好施加的影响正在让未来完全不用GenAI的编码变得越来越困难
+
+2026-12-06 10:40:23 repost=guarded/SlipBox/2026-12-06_10.35.23
+ 	
+> mberning
+> 
+> This is just sad for the culture and art of programming. They might as well give up on crystal too. And every other upstart and “long tail” language and framework out there. Truly an extinction level event.
+> 
+> 	
+> dudul
+> 
+> This is the next step. One of the main drivers of creating new programming languages is to make tools that are easier to use for programmers. Now they are mostly pointless.
+> And yes, it is very sad.
+> 
+> 	
+> behringer
+> 
+> It's not sad, it's the beginning of an era. We're getting rid of our paper tape readers and bringing on new, better tools and methods.
