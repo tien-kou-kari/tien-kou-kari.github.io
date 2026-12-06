@@ -335,3 +335,7 @@ Related: https://www.threads.com/@hmtwinter/post/DdkfXMpmqY0/
 2026-12-05 20:54:13 Attention Costs $100k https://tornikeo.com/your-attention-costs-100k/
 
 #fhn AI炒作明码标价
+
+2026-12-06 10:35:23 I'm Archiving the GTK Bindings - https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601
+
+#fhn GenAI带来的便利对开发者心态和偏好施加的影响正在让未来完全不用GenAI的编码变得越来越困难
