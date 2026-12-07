@@ -356,3 +356,7 @@ Related: https://www.threads.com/@hmtwinter/post/DdkfXMpmqY0/
 > behringer
 > 
 > It's not sad, it's the beginning of an era. We're getting rid of our paper tape readers and bringing on new, better tools and methods.
+
+2026-12-07 19:55:46 https://unseen-japan.com/karte-data-leak-japan-banks/ A Wave of Data Leaks in Japan Comes from a Single Marketing Tool
+
+#fhn
