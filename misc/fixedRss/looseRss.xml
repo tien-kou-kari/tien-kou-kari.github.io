@@ -6,6 +6,60 @@
     <atom:link href="https://tien-kou-kari.github.io/rss?periodType=loose&amp;spec=flow&amp;isStaticGen302Target=1" rel="self" type="application/rss+xml" />
     <description>Tien-kou No Tags: Noise, Silence Ancestors: misc/, SlipBox/, TheDesk/</description>
       <item>
+        <title>Tien-kou - 2026-12-11_22.02.21</title>
+        <link>https://tien-kou-kari.github.io/SlipBox/2026-12-11_22.02.21</link>
+        <guid isPermaLink="false">tien-kou-https://tien-kou-kari.github.io/-e1-guarded/SlipBox/2026-12-11_22.02.21</guid>
+        <pubDate>Fri, 11 Dec 2026 22:02:21 +0800</pubDate>
+        <description><![CDATA[
+
+
+<div class="sole-content-wrapper">
+  <div class="principal-content">
+<div class="lang-wrapper" lang="zh-Hans"><p><a href="https://note.com/yuki_ec/n/nc3381ba7012f" target="_blank">https://note.com/yuki_ec/n/nc3381ba7012f</a></p>
+
+
+</div>
+
+  </div>
+</div>
+        ]]></description>
+      </item>
+      <item>
+        <title>Tien-kou - 2026-12-11_21.19.26</title>
+        <link>https://tien-kou-kari.github.io/misc/tg/2026-12-11/2026-12-11_21.19.26</link>
+        <guid isPermaLink="false">tien-kou-https://tien-kou-kari.github.io/-e1-guarded/misc/tg/2026-12-11/2026-12-11_21.19.26</guid>
+        <pubDate>Fri, 11 Dec 2026 21:19:26 +0800</pubDate>
+        <description><![CDATA[
+
+
+<div class="sole-content-wrapper">
+  <div class="principal-content">
+<div class="lang-wrapper" lang="zh-Hans">
+
+  <div class="tg-wrapper-layout">
+    <div class="tg-wrapper-layout tg-wrapper-brief"><div class="tg-wrapper-layout tg-wrapper-brief"><div class="badge" style="display: inline-block; font-weight: bold;">
+[[Telegram]]
+</div>
+
+    </div></div>
+    <div class="tg-wrapper-layout tg-wrapper-body"><div class="tg-wrapper-layout tg-wrapper-body"><a target="_blank" href="https://t.me/prdm_thoughts" title="Telegram PeerChannel handle: prdm_thoughts" data-title="tg:prdm_thoughts">Pseudorandom Thoughts</a>
+
+    <span class="tg-timestamp">2026-12-11T18:20:39+08:00</span>
+
+    <div class="tg-white-space-preserve white-space-preserve tg-msg">甲方真正开始堆AI漏扫渗透代审就不难发现，瓶颈一下来到了人类的审核和修复端，甚至还没到修复而是到沟通，我们可以统一视作“蓝队人类的带宽上限”。
+现在好多安全厂商的防护侧产品也还是跟风做，面向人类的老平台堆workflow堆mcp堆skills跟（没意识到也不相信AI发展速度的）甲方吹牛显得已经AI化（而任何高强度用AI的人都能意识到，这是国模厂两三个月后训练一缸cyber就结束了的事情），没思考清楚<b>how to scale with LLMs</b>这个问题，但防护的滞后性不是产品战略眼光跟AI脱节的理由，现在没出事是因为国产算力还没堆起来，暂时跑赢攻击成本下降，仅此而已，在低垂大果被摘完前，攻击成本下降是越来越狠的，而防守远没有。
+最近比较火的所谓AI攻AI防的思路依旧是行为轨迹捕获和高交互蜜罐等，但这种产品骗骗大肥鱼和哥们还行，但凡到Neon和Opus水平都能督穿人类的小把戏。安全风险根源仍是不靠谱的推理行为派生的不靠谱的组织结构派生出的不靠谱的软硬件网络架构导致的，那么两年甚至一年以内我们就可能需要在起夜级防护方面承载和管理比人类快100倍多1000倍的推理行为，如何有效组织和fan out推理与执行，如何提高信噪比，如何让ai有效快速安全做环境取证，快速dry-run，做到跨领域的A2A端到端，甚至是不是可以开始做局部的formalization……这远比徒手设计垃圾工作流重要。</div>
+    </div></div>
+  </div>
+
+
+</div>
+
+  </div>
+</div>
+        ]]></description>
+      </item>
+      <item>
         <title>Tien-kou - 2026-12-10_17.02.02</title>
         <link>https://tien-kou-kari.github.io/misc/tg/2026-12-10/2026-12-10_17.02.02</link>
         <guid isPermaLink="false">tien-kou-https://tien-kou-kari.github.io/-e1-guarded/misc/tg/2026-12-10/2026-12-10_17.02.02</guid>
@@ -259,94 +313,6 @@ CVE-2026-142748 IIS/<a href="ASP.NET">ASP.NET</a> RCE
           <p>Our pilot helped discover hundreds of millions of new pages using just 1% of our network. Now we&#39;re bringing the same benefit to every site using Cloudflare.</p>
             <img loading="lazy" class="tg-img tg-photo" src="https://tien-kou-kari.github.io/misc/tg/media/m-5822103984397816161.png" title="Telegram wepbage media id 5822103984397816161" alt="A picture related to current telegram webpage message. No more alt detail for now." />
         </div></div></div>
-    </div></div>
-  </div>
-
-
-</div>
-
-  </div>
-</div>
-        ]]></description>
-      </item>
-      <item>
-        <title>Tien-kou - 2026-12-08_20.46.08</title>
-        <link>https://tien-kou-kari.github.io/misc/tg/2026-12-08/2026-12-08_20.46.08</link>
-        <guid isPermaLink="false">tien-kou-https://tien-kou-kari.github.io/-e1-guarded/misc/tg/2026-12-08/2026-12-08_20.46.08</guid>
-        <pubDate>Tue, 08 Dec 2026 20:46:08 +0800</pubDate>
-        <description><![CDATA[
-
-
-<div class="sole-content-wrapper">
-  <div class="principal-content">
-<div class="lang-wrapper" lang="zh-Hans">
-
-  <div class="tg-wrapper-layout">
-    <div class="tg-wrapper-layout tg-wrapper-brief"><div class="tg-wrapper-layout tg-wrapper-brief"><div class="badge" style="display: inline-block; font-weight: bold;">
-[[Telegram]]
-</div>
-
-    </div></div>
-    <div class="tg-wrapper-layout tg-wrapper-body"><div class="tg-wrapper-layout tg-wrapper-body">Hat&#39;s Public Chat
-    <div class="tg-msg-source-lv2">
-      <span class="tg-msg-source-lv2-explain">Forwarded from </span>
-          pass word
-    </div>
-      <div class="tg-involvement-layout"><div class="tg-involvement-layout"><div  class="tg-involvement-layout tg-involvement-type">
-      <span class="tg-involvement-type">[Re]</span>
-      </div><div class="tg-involvement-layout tg-involvement-body">Hat&#39;s Public Chat
-    <div class="tg-msg-source-lv2">
-      <span class="tg-msg-source-lv2-explain">Forwarded from </span><a target="_blank" href="https://t.me/hatschannel" title="Telegram PeerChannel handle: hatschannel" data-title="tg:hatschannel">HAT&#39;s Public Channel | 🫪</a>
-    </div>
-
-    <span class="tg-timestamp">2026-12-08T20:45:57+08:00</span>
-
-    <div class="tg-white-space-preserve white-space-preserve tg-msg">注意到 agy 修复了不遵守系统代理的问题
-
-<a href="https://antigravity.google/docs/changelog/">https://antigravity.google/docs/changelog/</a></div>
-      <img loading="lazy" class="tg-img tg-photo" src="https://tien-kou-kari.github.io/misc/tg/media/m-5818930699350774051.png" title="Telegram media id 5818930699350774051" alt="A picture from Telegram, related to current message. No more alt detail for now." />
-      </div></div></div>
-
-    <span class="tg-timestamp">2026-12-08T20:45:57+08:00</span>
-
-    <div class="tg-white-space-preserve white-space-preserve tg-msg">神人，将近一年了fix这个，你不说大家都以为是feature，间接带动了一批tun、全局代理相关解决方案的普及</div>
-    </div></div>
-  </div>
-
-
-</div>
-
-  </div>
-</div>
-        ]]></description>
-      </item>
-      <item>
-        <title>Tien-kou - 2026-12-08_20.43.38</title>
-        <link>https://tien-kou-kari.github.io/misc/tg/2026-12-08/2026-12-08_20.43.38</link>
-        <guid isPermaLink="false">tien-kou-https://tien-kou-kari.github.io/-e1-guarded/misc/tg/2026-12-08/2026-12-08_20.43.38</guid>
-        <pubDate>Tue, 08 Dec 2026 20:43:38 +0800</pubDate>
-        <description><![CDATA[
-
-
-<div class="sole-content-wrapper">
-  <div class="principal-content">
-<div class="lang-wrapper" lang="zh-Hans">
-
-  <div class="tg-wrapper-layout">
-    <div class="tg-wrapper-layout tg-wrapper-brief"><div class="tg-wrapper-layout tg-wrapper-brief"><div class="badge" style="display: inline-block; font-weight: bold;">
-[[Telegram]]
-</div>
-
-    </div></div>
-    <div class="tg-wrapper-layout tg-wrapper-body"><div class="tg-wrapper-layout tg-wrapper-body">Hat&#39;s Public Chat
-    <div class="tg-msg-source-lv2">
-      <span class="tg-msg-source-lv2-explain">Forwarded from </span>
-          pass word
-    </div>
-
-    <span class="tg-timestamp">2026-12-08T20:43:09+08:00</span>
-
-    <div class="tg-white-space-preserve white-space-preserve tg-msg">神人，将近一年了fix这个，你不说大家都以为是feature，间接带动了一批tun、全局代理相关解决方案的普及</div>
     </div></div>
   </div>
 
