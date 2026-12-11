@@ -360,3 +360,5 @@ Related: https://www.threads.com/@hmtwinter/post/DdkfXMpmqY0/
 2026-12-07 19:55:46 https://unseen-japan.com/karte-data-leak-japan-banks/ A Wave of Data Leaks in Japan Comes from a Single Marketing Tool
 
 #fhn
+
+2026-12-11 22:02:21 https://note.com/yuki_ec/n/nc3381ba7012f
