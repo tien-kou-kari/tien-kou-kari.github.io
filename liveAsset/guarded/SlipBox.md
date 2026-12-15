@@ -362,3 +362,25 @@ Related: https://www.threads.com/@hmtwinter/post/DdkfXMpmqY0/
 #fhn
 
 2026-12-11 22:02:21 https://note.com/yuki_ec/n/nc3381ba7012f
+
+2026-12-15 23:41:54 <div lang="ja-JP">
+<blockquote>
+すべて無くなってく　お気に入りの靴も<br />
+いつかの雑誌も　とうに擦切ったCDも<br />
+プランターの隅の方からさかさまにして刺すアレも<br />
+ぜんぶ明日で終わり<br />
+<br />
+すべて無くなってく　お気に入りの服も<br />
+古びたカセットも　君が好きだった煙草も<br />
+ベッド脇の棚に便利そうだからねって置いといたアレも<br />
+ぜんぶ明日で終わり<br />
+</div>
+
+--[*Goodbye, Shoegazer*](https://www.youtube.com/watch?v=TV1jbMpLHRw)
+
+<div lang="en-US">
+<blockquote>
+th-th-th-th-th-th-things made me who I became today without knowing who made them, tapes, records, books, everything I found great was sunfaded.
+</div>
+
+--[<span lang="ja-JP">「サンフェーデッド」</span>](https://www.youtube.com/watch?v=XLwmEuM0dIw)
