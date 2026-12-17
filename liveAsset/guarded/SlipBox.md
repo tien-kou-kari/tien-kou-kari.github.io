@@ -388,3 +388,7 @@ th-th-th-th-th-th-things made me who I became today without knowing who made the
 2026-12-17 20:14:44 又一个可以查极乐迪斯科文案的网站，视觉风格特别有品
 
 https://certifiedbarnacle.github.io/#actor/396
+
+2026-12-17 20:35:44 https://disco-elysium-scribe.pages.dev/
+
+And...
