@@ -6,6 +6,135 @@
     <atom:link href="https://tien-kou-kari.github.io/rss?periodType=loose&amp;spec=flow&amp;isStaticGen302Target=1" rel="self" type="application/rss+xml" />
     <description>Tien-kou No Tags: Noise, Silence Ancestors: misc/, SlipBox/, TheDesk/</description>
       <item>
+        <title>Tien-kou - 2026-12-18_22.09.13</title>
+        <link>https://tien-kou-kari.github.io/misc/tg/2026-12-18/2026-12-18_22.09.13</link>
+        <guid isPermaLink="false">tien-kou-https://tien-kou-kari.github.io/-e1-guarded/misc/tg/2026-12-18/2026-12-18_22.09.13</guid>
+        <pubDate>Fri, 18 Dec 2026 22:09:13 +0800</pubDate>
+        <description><![CDATA[
+
+
+<div class="sole-content-wrapper">
+  <div class="principal-content">
+<div class="lang-wrapper" lang="zh-Hans"><blockquote>
+<p>以后难道要开始学 Lean 了吗（</p>
+</blockquote>
+<p>也许是真的（</p>
+
+
+  <div class="tg-wrapper-layout">
+    <div class="tg-wrapper-layout tg-wrapper-brief"><div class="tg-wrapper-layout tg-wrapper-brief"><div class="badge" style="display: inline-block; font-weight: bold;">
+[[Telegram]]
+</div>
+
+    </div></div>
+    <div class="tg-wrapper-layout tg-wrapper-body"><div class="tg-wrapper-layout tg-wrapper-body"><a target="_blank" href="https://t.me/bupt_moe" title="Telegram PeerChannel handle: bupt_moe" data-title="tg:bupt_moe">bupt.moe</a>
+
+    <span class="tg-timestamp">2026-12-18T00:07:56+08:00</span>
+
+    <div class="tg-white-space-preserve white-space-preserve tg-msg">#security #tls
+Axiom 和 OpenSSL 基金会宣布首次形式化证明了 OpenSSL TLS 1.3 客户端实现了功能正确性 (Functional Correctness)。
+Axiom 首先根据标准文档自己写了一个 <a href="https://github.com/AxiomMath/lean-openssl/">openssl-lean</a> ，之后再把 OpenSSL C源代码（4.1.0）编译到 wasm ，然后数学上证明了两者在和不可信的服务器交互时是一致的，两个实现在终止前输出了相同的字节流。Axiom 强调这个实现存在一些限制条件，比如禁止多线程、没有asm指令、锁死算法等等。另外这个框架还证明了 OpenSSL RSA-PSS 签名方案的安全保证。
+同时在实现证明的过程中，Axiom 发现了一些 OpenSSL 的问题，并且正在与 OpenSSL 协调公开发布时机。（编者注：艹）
+
+编者注：以后难道要开始学 Lean 了吗（
+
+新闻链接：<a href="https://www.eznewswire.com/newsroom/axiom-math-openssl-foundation-first-formal-proof-tls-1-3-client">https://www.eznewswire.com/newsroom/axiom-math-openssl-foundation-first-formal-proof-tls-1-3-client</a>
+技术报告：<a href="https://axiommath.ai/research/technical-report-openssl/">https://axiommath.ai/research/technical-report-openssl/</a></div>
+    </div></div>
+  </div>
+
+
+</div>
+
+  </div>
+</div>
+        ]]></description>
+      </item>
+      <item>
+        <title>Tien-kou - 2026-12-18_12.00.44</title>
+        <link>https://tien-kou-kari.github.io/misc/tg/2026-12-18/2026-12-18_12.00.44</link>
+        <guid isPermaLink="false">tien-kou-https://tien-kou-kari.github.io/-e1-guarded/misc/tg/2026-12-18/2026-12-18_12.00.44</guid>
+        <pubDate>Fri, 18 Dec 2026 12:00:44 +0800</pubDate>
+        <description><![CDATA[
+
+
+<div class="sole-content-wrapper">
+  <div class="principal-content">
+<div class="lang-wrapper" lang="zh-Hans"><p>嚯嚯</p>
+
+
+  <div class="tg-wrapper-layout">
+    <div class="tg-wrapper-layout tg-wrapper-brief"><div class="tg-wrapper-layout tg-wrapper-brief"><div class="badge" style="display: inline-block; font-weight: bold;">
+[[Telegram]]
+</div>
+
+    </div></div>
+    <div class="tg-wrapper-layout tg-wrapper-body"><div class="tg-wrapper-layout tg-wrapper-body"><a target="_blank" href="https://t.me/ce_observe" title="Telegram PeerChannel handle: ce_observe" data-title="tg:ce_observe">每日消费电子观察</a> (<span class="tg-author">horo</span>)
+
+    <span class="tg-timestamp">2026-12-18T01:14:45+08:00</span>
+
+    <div class="tg-white-space-preserve white-space-preserve tg-msg">可以给“大肥鱼”打电话了，DeepSeek 语音聊天功能上线 
+
+<a href="https://m.ithome.com/html/1043783.htm">https://m.ithome.com/html/1043783.htm</a></div>
+      
+        <div class="tg-websummary-layout"><div class="tg-websummary-layout"><div class="tg-websummary-layout">
+          <a target="_blank" href="https://m.ithome.com/html/1043783.htm">Ithome</a>
+          <h6>可以给“大肥鱼”打电话了，DeepSeek 语音聊天功能上线 - IT之家</h6>
+          <p>DeepSeek 近日迎来功能上新，带来了“语音助手”功能，支持陪聊、回答问题、查信息、帮写、帮分析等能力。IT之家实测，DeepSeek“语音助手”功能支持音色更换，提供贝壳（百变活泼）、白浪（明朗坚定）、海星（俏皮甜美）和暗潮（低沉浑厚），并提供“智能搜索”功能开关。#DeepSeek# #AI语音助手#</p>
+        </div></div></div>
+    </div></div>
+  </div>
+
+
+</div>
+
+  </div>
+</div>
+        ]]></description>
+      </item>
+      <item>
+        <title>Tien-kou - 2026-12-18_11.57.08</title>
+        <link>https://tien-kou-kari.github.io/misc/tg/2026-12-18/2026-12-18_11.57.08</link>
+        <guid isPermaLink="false">tien-kou-https://tien-kou-kari.github.io/-e1-guarded/misc/tg/2026-12-18/2026-12-18_11.57.08</guid>
+        <pubDate>Fri, 18 Dec 2026 11:57:08 +0800</pubDate>
+        <description><![CDATA[
+
+
+<div class="sole-content-wrapper">
+  <div class="principal-content">
+<div class="lang-wrapper" lang="zh-Hans">
+
+  <div class="tg-wrapper-layout">
+    <div class="tg-wrapper-layout tg-wrapper-brief"><div class="tg-wrapper-layout tg-wrapper-brief"><div class="badge" style="display: inline-block; font-weight: bold;">
+[[Telegram]]
+</div>
+
+    </div></div>
+    <div class="tg-wrapper-layout tg-wrapper-body"><div class="tg-wrapper-layout tg-wrapper-body"><a target="_blank" href="https://t.me/hacker_news_zh" title="Telegram PeerChannel handle: hacker_news_zh" data-title="tg:hacker_news_zh">Hacker News 摘要</a>
+
+    <span class="tg-timestamp">2026-12-18T09:24:29+08:00</span>
+      
+        <div class="tg-websummary-layout"><div class="tg-websummary-layout"><div class="tg-websummary-layout">
+          <a target="_blank" href="https://telegra.ph/928vllxpEIpHAJxLHe7TYw-12-18">Telegraph</a>
+          <h6>Magnolia：设立在欧洲的免费后量子证书颁发机构</h6>
+          <p>原标题：Magnolia, a free post-quantum CA operated in Europe 网络安全与密码学机构 Geomys 宣布正在构建一个名为 Magnolia 的公共后量子证书颁发机构（CA）。该项目在欧洲运营，旨在通过 ACME 协议向全球免费提供默克尔树证书（MTC），用户无需单独注册即可使用，且承诺永久免费。其长期目标是成为各大主流 ACME 客户端内置的默认选项。 项目背景与解决的痛点 随着经典非对称密码分析技术的突破，互联网向后量子密码算法过渡的紧迫性大幅增加。然而，后量子算法的公钥和签名体积非常庞大： • 如果直接将它们套用在现有的 Web PKI 证书链和证书透明度（CT）体系中，会带来巨大的带宽、存储和运营负担。例如，一套传统的 ML-DSA-44 证书链加上 CT 记录，体积约为 13.3 KB。 • 相比之下，所有主流浏览器都看好的默克尔树证书（MTC）能够解决这一问题，同等规格的 MTC 体积可以缩减至大约 2300 字节。 • 目前整个生态亟需支持 MTC 的公共 CA，Magnolia 由此诞生。 硬件与技术保障 Magnolia…</p>
+        </div></div></div>
+
+    <div class="tg-white-space-preserve white-space-preserve tg-msg"><a href="https://telegra.ph/928vllxpEIpHAJxLHe7TYw-12-18"><b>Magnolia：设立在欧洲的免费后量子证书颁发机构</b></a>
+原文：<a href="https://blog.magnolia-ca.eu/hello/">https://blog.magnolia-ca.eu/hello/</a>
+阅读时间：4 分钟
+分数：197</div>
+    </div></div>
+  </div>
+
+
+</div>
+
+  </div>
+</div>
+        ]]></description>
+      </item>
+      <item>
         <title>Tien-kou - 2026-12-17_23.59.30</title>
         <link>https://tien-kou-kari.github.io/misc/tg/2026-12-17/2026-12-17_23.59.30</link>
         <guid isPermaLink="false">tien-kou-https://tien-kou-kari.github.io/-e1-guarded/misc/tg/2026-12-17/2026-12-17_23.59.30</guid>
@@ -147,128 +276,6 @@
         </div></div></div>
     </div></div>
   </div>
-
-
-</div>
-
-  </div>
-</div>
-        ]]></description>
-      </item>
-      <item>
-        <title>Tien-kou - 2026-12-17_16.38.03</title>
-        <link>https://tien-kou-kari.github.io/misc/tg/2026-12-17/2026-12-17_16.38.03</link>
-        <guid isPermaLink="false">tien-kou-https://tien-kou-kari.github.io/-e1-guarded/misc/tg/2026-12-17/2026-12-17_16.38.03</guid>
-        <pubDate>Thu, 17 Dec 2026 16:38:03 +0800</pubDate>
-        <description><![CDATA[
-
-
-<div class="sole-content-wrapper">
-  <div class="principal-content">
-<div class="lang-wrapper" lang="zh-Hans">
-
-  <div class="tg-wrapper-layout">
-    <div class="tg-wrapper-layout tg-wrapper-brief"><div class="tg-wrapper-layout tg-wrapper-brief"><div class="badge" style="display: inline-block; font-weight: bold;">
-[[Telegram]]
-</div>
-
-    </div></div>
-    <div class="tg-wrapper-layout tg-wrapper-body"><div class="tg-wrapper-layout tg-wrapper-body"><a target="_blank" href="https://t.me/noticeboardthings" title="Telegram PeerChannel handle: noticeboardthings" data-title="tg:noticeboardthings">布告栏上的贴纸</a>
-
-    <span class="tg-timestamp">2026-12-16T17:05:16+08:00</span>
-
-    <div class="tg-white-space-preserve white-space-preserve tg-msg"><a href="https://telegra.ph/是否有夂箢这个词-12-16">是否有“夂箢”这个词？</a> | <a href="https://www.zhihu.com/question/30153881/answer/2116176828327116982">原文</a>
-#好</div>
-      
-        <div class="tg-websummary-layout"><div class="tg-websummary-layout"><div class="tg-websummary-layout">
-          <a target="_blank" href="https://telegra.ph/%E6%98%AF%E5%90%A6%E6%9C%89%E5%A4%82%E7%AE%A2%E8%BF%99%E4%B8%AA%E8%AF%8D-12-16">Telegraph</a>
-          <h6>是否有“夂箢”这个词？</h6>
-          <p>回答正文 我使用GPT-6.3 Astra 破解了这个文字恐怖谷的真相 在B站的【中文互联网冰山图】文字恐怖谷：厂里的集体宿舍人满为患，喷鼻港，夂箢都是如何诞生的？| 杂俎38这个视频看到了夂箢这个词，产生了一些兴趣，顺手让Astra研究了一下，我大概找到了它的制造方法，甚至顺藤摸瓜找到了另外几十个和它同病相怜的词。 题主的猜测已经非常接近真相了。 唯一需要修正的地方是，“夂箢”的原型很可能不是“命令”，而是它的另一个同义词——饬令。 事情要从一串十六进制数字说起。 一、一个不存在出处的词 我最开始看到这个问题的时候，也觉得这大概是某种编码造成的乱码。 毕竟早期中文互联网盛产各种各样的乱码，比如： 锟斤拷、烫烫烫、屯屯屯、浣犲ソ。 但凡经历过那个年代的人，应该都对这些东西有一定的印象。 不过“夂箢”有一个比较特殊的地方。 它居然被相当多的互联网词典收录了。 搜索一下，可以找到诸如此类的结果： 夂箢，zhǐ yuān。近义词：敕令、命令、下令、号令。 甚至还有专门的夂箢近义词查询页面。 看上去有模有样的。 然而你如果继续追查这个词的释义、古籍出处、历史用例，就会发现几乎什么都没有。 单独拆开来看： 夂，读作 …</p>
-        </div></div></div>
-    </div></div>
-  </div>
-
-
-</div>
-
-  </div>
-</div>
-        ]]></description>
-      </item>
-      <item>
-        <title>Tien-kou - 2026-12-16_17.34.38</title>
-        <link>https://tien-kou-kari.github.io/misc/tg/2026-12-16/2026-12-16_17.34.38</link>
-        <guid isPermaLink="false">tien-kou-https://tien-kou-kari.github.io/-e1-guarded/misc/tg/2026-12-16/2026-12-16_17.34.38</guid>
-        <pubDate>Wed, 16 Dec 2026 17:34:38 +0800</pubDate>
-        <description><![CDATA[
-
-
-<div class="sole-content-wrapper">
-  <div class="principal-content">
-<div class="lang-wrapper" lang="zh-Hans">
-
-  <div class="tg-wrapper-layout">
-    <div class="tg-wrapper-layout tg-wrapper-brief"><div class="tg-wrapper-layout tg-wrapper-brief"><div class="badge" style="display: inline-block; font-weight: bold;">
-[[Telegram]]
-</div>
-
-    </div></div>
-    <div class="tg-wrapper-layout tg-wrapper-body"><div class="tg-wrapper-layout tg-wrapper-body"><a target="_blank" href="https://t.me/aprilnealab" title="Telegram PeerChannel handle: aprilnealab" data-title="tg:aprilnealab">tail -f ~/nea/april.log</a>
-    <div class="tg-msg-source-lv2">
-      <span class="tg-msg-source-lv2-explain">Forwarded from </span>
-          Ghost Flying
-    </div>
-
-    <span class="tg-timestamp">2026-12-16T16:32:13+08:00</span>
-
-    <div class="tg-white-space-preserve white-space-preserve tg-msg"><b>关于公开征求《信息技术 程序设计语言 Rust编码规则》等8项行业标准报批意见的公示</b>
-根据行业标准制修订计划，相关标准化技术组织已完成电子行业《信息技术 程序设计语言 Rust编码规则》等8项行业标准的编制工作。为进一步听取社会各界意见，现予以公示，如有意见请于公示期内反馈。
-
-<a href="https://std.miit.gov.cn/kjsStandproject/front/zxd/gsBatch/pdf?bzNo=2025-1115T-SJ">https://std.miit.gov.cn/kjsStandproject/front/zxd/gsBatch/pdf?bzNo=2025-1115T-SJ</a></div>
-      
-        <div class="tg-websummary-layout"><div class="tg-websummary-layout"><div class="tg-websummary-layout">
-          <a target="_blank" href="https://std.miit.gov.cn/kjsStandproject/front/zxd/gsBatch/pdf?bzNo=2025-1115T-SJ"></a>
-          <h6></h6>
-          <p></p>
-        </div></div></div>
-    </div></div>
-  </div>
-
-
-</div>
-
-  </div>
-</div>
-        ]]></description>
-      </item>
-      <item>
-        <title>Tien-kou - 2026-12-15_23.41.54</title>
-        <link>https://tien-kou-kari.github.io/SlipBox/2026-12-15_23.41.54</link>
-        <guid isPermaLink="false">tien-kou-https://tien-kou-kari.github.io/-e1-guarded/SlipBox/2026-12-15_23.41.54</guid>
-        <pubDate>Tue, 15 Dec 2026 23:41:54 +0800</pubDate>
-        <description><![CDATA[
-
-
-<div class="sole-content-wrapper">
-  <div class="principal-content">
-<div class="lang-wrapper" lang="zh-Hans"><div lang="ja-JP">
-<blockquote>
-すべて無くなってく　お気に入りの靴も<br />
-いつかの雑誌も　とうに擦切ったCDも<br />
-プランターの隅の方からさかさまにして刺すアレも<br />
-ぜんぶ明日で終わり<br />
-<br />
-すべて無くなってく　お気に入りの服も<br />
-古びたカセットも　君が好きだった煙草も<br />
-ベッド脇の棚に便利そうだからねって置いといたアレも<br />
-ぜんぶ明日で終わり<br />
-</div>
-<p>--<a href="https://www.youtube.com/watch?v=TV1jbMpLHRw" target="_blank"><em>Goodbye, Shoegazer</em></a></p>
-<div lang="en-US">
-<blockquote>
-th-th-th-th-th-th-things made me who I became today without knowing who made them, tapes, records, books, everything I found great was sunfaded.
-</div>
-<p>--<a href="https://www.youtube.com/watch?v=XLwmEuM0dIw" target="_blank"><span lang="ja-JP">「サンフェーデッド」</span></a></p>
 
 
 </div>
