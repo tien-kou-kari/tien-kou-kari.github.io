@@ -392,3 +392,7 @@ https://certifiedbarnacle.github.io/#actor/396
 2026-12-17 20:35:44 https://disco-elysium-scribe.pages.dev/
 
 And...
+
+2026-12-19 13:20:27 Academic Conferences Are Overloaded. Peer Review Is Broken - https://rohan.padhye.org/posts/peer-review-is-broken.html
+
+#fhn
