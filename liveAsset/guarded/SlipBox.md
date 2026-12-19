@@ -400,3 +400,7 @@ And...
 2026-12-19 19:40:05 “Reject all” didn’t stop tracking on popular websites where the click worked - https://opendingo.com/research/2026-11-popular-websites
 
 #fhn 哈哈，不会真有人信了吧🤡
+
+2026-12-19 19:58:40 Pangram Bounty Claimed - https://www.pangram.com/blog/false-positive-bounty-update-2026
+
+#fhn 为Pangram这个GenAI/LLM生成的文本检测服务找可确认的假阳性的bounty（里面有提到上一个发现的样本是Tao Lin的一首诗，非常有趣！）
