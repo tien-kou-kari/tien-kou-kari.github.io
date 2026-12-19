@@ -396,3 +396,7 @@ And...
 2026-12-19 13:20:27 Academic Conferences Are Overloaded. Peer Review Is Broken - https://rohan.padhye.org/posts/peer-review-is-broken.html
 
 #fhn
+
+2026-12-19 19:40:05 “Reject all” didn’t stop tracking on popular websites where the click worked - https://opendingo.com/research/2026-11-popular-websites
+
+#fhn 哈哈，不会真有人信了吧🤡
