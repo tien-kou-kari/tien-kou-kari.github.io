@@ -404,3 +404,7 @@ And...
 2026-12-19 19:58:40 Pangram Bounty Claimed - https://www.pangram.com/blog/false-positive-bounty-update-2026
 
 #fhn 为Pangram这个GenAI/LLM生成的文本检测服务找可确认的假阳性的bounty（里面有提到上一个发现的样本是Tao Lin的一首诗，非常有趣！）
+
+2026-12-20 10:55:32 发现我不能通过小红书搜索知道现在哪里在下雪。
+
+全是假的
