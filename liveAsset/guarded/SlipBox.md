@@ -421,3 +421,9 @@ And...
 
 -- [*The Crypto Anarchist Manifesto*](https://nakamotoinstitute.org/library/crypto-anarchist-manifesto/)
 
+
+2026-12-21 23:05:25 以前经常奇怪为什么微博KOL的贴文及其他各路语料中偶见某些字是“康熙部首”（在特定的字体下，字形与更常见的Unicode汉字码的字形明显不同）。今天发现自己生成出来（用`auaggy.markdown-pdf-revived-3.0.1-universal`这个VSCode插件打印出来的，实际上等价于Chrome打印，用Chrome打印也可复现）的PDF就有可能导致这个问题。
+
+简单来说是如果打印时所用字体在汉字和康熙字母上的字形是一样的话（例如Noto Sans SC），生成的 PDF 的 ToUnicode 表和 ActualText 甚至有可能会 disagree on 一个字符是什么 Unicode 码。如果 PDF 阅读器取的是 ToUnicode 表就可能复制出个康熙部首来。
+
+之前有人研究过这个问题 [[1]](https://github.com/typst/typst/issues/4582) [[2]](https://zhuanlan.zhihu.com/p/704523436)
