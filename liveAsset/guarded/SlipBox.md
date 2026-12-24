@@ -421,6 +421,7 @@ And...
 
 -- [*The Crypto Anarchist Manifesto*](https://nakamotoinstitute.org/library/crypto-anarchist-manifesto/)
 
+2026的今日必须再次播发
 
 2026-12-21 23:05:25 以前经常奇怪为什么微博KOL的贴文及其他各路语料中偶见某些字是“康熙部首”（在特定的字体下，字形与更常见的Unicode汉字码的字形明显不同）。今天发现自己生成出来（用`auaggy.markdown-pdf-revived-3.0.1-universal`这个VSCode插件打印出来的，实际上等价于Chrome打印，用Chrome打印也可复现）的PDF就有可能导致这个问题。
 
