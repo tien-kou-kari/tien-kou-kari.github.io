@@ -431,3 +431,21 @@ And...
 2026-12-24 00:39:05 解决鬼畜区近20年的未解之谜——老外在哪里争夺金坷垃？_哔哩哔哩_bilibili https://www.bilibili.com/video/BV1kDUrzFENB/
 
 天哪
+
+2026-12-24 22:06:17 转载 https://blog.yitianshijie.net/2026/12/12/6200/
+
+@yllan，[二零一八](https://twitter.com/yllan/status/1017406951896973312)：
+
+> 十年前的我會想買台嶄新的 MacBook Pro 好好犒賞自己爽一下。現在？也許沒那麼簡單了。我想要一個有希望的社會、環境可以生活在裡面。
+
+Cory Dransfeldt，[二零二六](https://www.coryd.dev/posts/2026/im-not-excited-about-tech-anymore)：
+
+> 新技術已不再令我興奮......我不在乎自動駕駛。我更願意看到的士司機開的士能討到生活。我更願意把投資導向公共交通和基礎設施；我不在乎摺疊手機。我有一支屏幕足夠好用的普通手機......我不需要加密貨幣......我不在乎社交平台或短影片......我不在乎妳的 AI 研究......家電不需要連互聯網......汽車不應該有訂閱制服務。
+>
+> ......
+>
+> 所以我爲什麼而興奮？大體是穩定的、沉悶的東西。開放協議、標準，以及其它經歷了時間考驗的東西。我喜歡電郵。我喜歡 RSS。我喜歡 API 與軟件工具整合。我喜歡去中心化的社交平台。我喜歡只把一件事做好的工具。比如？比如這些：
+
+Related: I'm not excited about tech anymore • Cory Dransfeldt - https://www.coryd.dev/posts/2026/im-not-excited-about-tech-anymore
+
+一些小SocDem思想
