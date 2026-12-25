@@ -6,6 +6,148 @@
     <atom:link href="https://tien-kou-kari.github.io/rss?periodType=loose&amp;spec=flow&amp;isStaticGen302Target=1" rel="self" type="application/rss+xml" />
     <description>Tien-kou No Tags: Noise, Silence Ancestors: misc/, SlipBox/, TheDesk/</description>
       <item>
+        <title>Tien-kou - 2026-12-25_21.50.00</title>
+        <link>https://tien-kou-kari.github.io/misc/tg/2026-12-25/2026-12-25_21.50.00</link>
+        <guid isPermaLink="false">tien-kou-https://tien-kou-kari.github.io/-e1-guarded/misc/tg/2026-12-25/2026-12-25_21.50.00</guid>
+        <pubDate>Fri, 25 Dec 2026 21:50:00 +0800</pubDate>
+        <description><![CDATA[
+
+
+<div class="sole-content-wrapper">
+  <div class="principal-content">
+<div class="lang-wrapper" lang="zh-Hans">
+
+  <div class="tg-wrapper-layout">
+    <div class="tg-wrapper-layout tg-wrapper-brief"><div class="tg-wrapper-layout tg-wrapper-brief"><div class="badge" style="display: inline-block; font-weight: bold;">
+[[Telegram]]
+</div>
+
+    </div></div>
+    <div class="tg-wrapper-layout tg-wrapper-body"><div class="tg-wrapper-layout tg-wrapper-body"><a target="_blank" href="https://t.me/outvivid" title="Telegram PeerChannel handle: outvivid" data-title="tg:outvivid">层叠 - The Cascading</a>
+
+    <span class="tg-timestamp">2026-12-25T12:44:47+08:00</span>
+
+    <div class="tg-white-space-preserve white-space-preserve tg-msg">🔴 ZeroTier 被骇，QEMU 虚拟机逃逸，anacron 后门。
+
+- ZeroTier 发现被骇，并建议用户重建网络和重置 MFA 等。 [1]
+- QEMU 虚拟机提权/逃逸漏洞。 (CVE-2026-137688) [2]
+  - 影响 5.1 或更新版本，包括 Proxmox VE/Debian/Ubuntu/Alma Linux 等发行版。
+  - PVE 有个 fix 是 11.1.3-7 [4]；其它发行版尚未发布修复。
+- anacron 被注入可用于提权执行特定脚本的后门。修复于 2.3-53.1。 (CVE-2026-159651) [3]
+  - 影响 2.3-46 至 2.3-53 版本，包括 Debian Testing/Ubuntu 26.10/Kali 等发行版。
+
+1. <a href="https://status.zerotier.com/posts/details/PEAUZTB">status.zerotier.com/~</a>
+2. <a href="https://gitlab.com/qemu-project/qemu/-/work_items/4940">gl:qemu-project/qemu#4940</a>
+3. <a href="http://openwall.com/lists/oss-security/2026/12/24/12">openwall.com/~</a>
+4. <a href="https://forum.proxmox.com/threads/cve-2026-137688-any-eta-for-a-patched-pve-qemu-kvm-package.188223/page-2#post-879031">forum.proxmox.com/~</a>
+
+linksrc: <a href="https://t.me/bupt_moe/2967">https://t.me/bupt_moe/2967</a>
+linksrc: <a href="https://t.me/hatschannel/7705">https://t.me/hatschannel/7705</a>
+
+#ZeroTier #QEMU #Anacron</div>
+      
+        <div class="tg-websummary-layout"><div class="tg-websummary-layout"><div class="tg-websummary-layout">
+          <a target="_blank" href="https://status.zerotier.com/posts/details/PEAUZTB"></a>
+          <h6></h6>
+          <p></p>
+        </div></div></div>
+    </div></div>
+  </div>
+
+
+</div>
+
+  </div>
+</div>
+        ]]></description>
+      </item>
+      <item>
+        <title>Tien-kou - 2026-12-25_21.49.56</title>
+        <link>https://tien-kou-kari.github.io/misc/tg/2026-12-25/2026-12-25_21.49.56</link>
+        <guid isPermaLink="false">tien-kou-https://tien-kou-kari.github.io/-e1-guarded/misc/tg/2026-12-25/2026-12-25_21.49.56</guid>
+        <pubDate>Fri, 25 Dec 2026 21:49:56 +0800</pubDate>
+        <description><![CDATA[
+
+
+<div class="sole-content-wrapper">
+  <div class="principal-content">
+<div class="lang-wrapper" lang="zh-Hans">
+
+  <div class="tg-wrapper-layout">
+    <div class="tg-wrapper-layout tg-wrapper-brief"><div class="tg-wrapper-layout tg-wrapper-brief"><div class="badge" style="display: inline-block; font-weight: bold;">
+[[Telegram]]
+</div>
+
+    </div></div>
+    <div class="tg-wrapper-layout tg-wrapper-body"><div class="tg-wrapper-layout tg-wrapper-body"><a target="_blank" href="https://t.me/ce_observe" title="Telegram PeerChannel handle: ce_observe" data-title="tg:ce_observe">每日消费电子观察</a> (<span class="tg-author">horo</span>)
+
+    <span class="tg-timestamp">2026-12-25T17:17:43+08:00</span>
+
+    <div class="tg-white-space-preserve white-space-preserve tg-msg">韩国拟扩展数字“橡皮擦”，协助年轻人删除父母“晒娃”痕迹 
+
+<a href="https://m.ithome.com/html/1047573.htm">https://m.ithome.com/html/1047573.htm</a></div>
+      
+        <div class="tg-websummary-layout"><div class="tg-websummary-layout"><div class="tg-websummary-layout">
+          <a target="_blank" href="https://m.ithome.com/html/1047573.htm">Ithome</a>
+          <h6>韩国拟扩展数字“橡皮擦”，协助年轻人删除父母“晒娃”痕迹 - IT之家</h6>
+          <p>韩国拟扩大数字橡皮擦服务范围，30 岁以下人群可申请删除父母早年发布的“晒娃”内容，相关法规也将同步修订以完善未成年人数字被遗忘权。#韩国数字橡皮擦#</p>
+        </div></div></div>
+    </div></div>
+  </div>
+
+
+</div>
+
+  </div>
+</div>
+        ]]></description>
+      </item>
+      <item>
+        <title>Tien-kou - 2026-12-25_21.49.52</title>
+        <link>https://tien-kou-kari.github.io/misc/tg/2026-12-25/2026-12-25_21.49.52</link>
+        <guid isPermaLink="false">tien-kou-https://tien-kou-kari.github.io/-e1-guarded/misc/tg/2026-12-25/2026-12-25_21.49.52</guid>
+        <pubDate>Fri, 25 Dec 2026 21:49:52 +0800</pubDate>
+        <description><![CDATA[
+
+
+<div class="sole-content-wrapper">
+  <div class="principal-content">
+<div class="lang-wrapper" lang="zh-Hans">
+
+  <div class="tg-wrapper-layout">
+    <div class="tg-wrapper-layout tg-wrapper-brief"><div class="tg-wrapper-layout tg-wrapper-brief"><div class="badge" style="display: inline-block; font-weight: bold;">
+[[Telegram]]
+</div>
+
+    </div></div>
+    <div class="tg-wrapper-layout tg-wrapper-body"><div class="tg-wrapper-layout tg-wrapper-body">Kunagisa labs
+    <div class="tg-msg-source-lv2">
+      <span class="tg-msg-source-lv2-explain">Forwarded from </span>
+          viilann 🎐
+    </div>
+
+    <span class="tg-timestamp">2026-12-25T21:48:35+08:00</span>
+
+    <div class="tg-white-space-preserve white-space-preserve tg-msg"><a href="https://t.me/noticeboardthings/6982">https://t.me/noticeboardthings/6982</a></div>
+      
+        <div class="tg-websummary-layout"><div class="tg-websummary-layout"><div class="tg-websummary-layout">
+          <a target="_blank" href="https://t.me/noticeboardthings/6982">Telegram</a>
+          <h6>布告栏上的贴纸</h6>
+          <p>#金融
+https://telegra.ph/中国的支付清算体系是怎么玩的-07-19
+#好</p>
+        </div></div></div>
+    </div></div>
+  </div>
+
+
+</div>
+
+  </div>
+</div>
+        ]]></description>
+      </item>
+      <item>
         <title>Tien-kou - 2026-12-24_22.06.17</title>
         <link>https://tien-kou-kari.github.io/SlipBox/2026-12-24_22.06.17</link>
         <guid isPermaLink="false">tien-kou-https://tien-kou-kari.github.io/-e1-guarded/SlipBox/2026-12-24_22.06.17</guid>
@@ -168,123 +310,6 @@ BoringSSL 在解析多张证书时，如果 index 0 （叶证书）解析失败�
         </div></div></div>
     </div></div>
   </div>
-
-
-</div>
-
-  </div>
-</div>
-        ]]></description>
-      </item>
-      <item>
-        <title>Tien-kou - 2026-12-21_23.05.25</title>
-        <link>https://tien-kou-kari.github.io/SlipBox/2026-12-21_23.05.25</link>
-        <guid isPermaLink="false">tien-kou-https://tien-kou-kari.github.io/-e1-guarded/SlipBox/2026-12-21_23.05.25</guid>
-        <pubDate>Mon, 21 Dec 2026 23:05:25 +0800</pubDate>
-        <description><![CDATA[
-
-
-<div class="sole-content-wrapper">
-  <div class="principal-content">
-<div class="lang-wrapper" lang="zh-Hans"><p>以前经常奇怪为什么微博KOL的贴文及其他各路语料中偶见某些字是“康熙部首”（在特定的字体下，字形与更常见的Unicode汉字码的字形明显不同）。今天发现自己生成出来（用<code>auaggy.markdown-pdf-revived-3.0.1-universal</code>这个VSCode插件打印出来的，实际上等价于Chrome打印，用Chrome打印也可复现）的PDF就有可能导致这个问题。</p>
-<p>简单来说是如果打印时所用字体在汉字和康熙字母上的字形是一样的话（例如Noto Sans SC），生成的 PDF 的 ToUnicode 表和 ActualText 甚至有可能会 disagree on 一个字符是什么 Unicode 码。如果 PDF 阅读器取的是 ToUnicode 表就可能复制出个康熙部首来。</p>
-<p>之前有人研究过这个问题 <a href="https://github.com/typst/typst/issues/4582" target="_blank">[1]</a> <a href="https://zhuanlan.zhihu.com/p/704523436" target="_blank">[2]</a></p>
-
-
-</div>
-
-  </div>
-</div>
-        ]]></description>
-      </item>
-      <item>
-        <title>Tien-kou - 2026-12-20_22.55.32</title>
-        <link>https://tien-kou-kari.github.io/misc/tg/2026-12-20/2026-12-20_22.55.32</link>
-        <guid isPermaLink="false">tien-kou-https://tien-kou-kari.github.io/-e1-guarded/misc/tg/2026-12-20/2026-12-20_22.55.32</guid>
-        <pubDate>Sun, 20 Dec 2026 22:55:32 +0800</pubDate>
-        <description><![CDATA[
-
-
-<div class="sole-content-wrapper">
-  <div class="principal-content">
-<div class="lang-wrapper" lang="zh-Hans"><p>草草草草草草草草草</p>
-
-
-  <div class="tg-wrapper-layout">
-    <div class="tg-wrapper-layout tg-wrapper-brief"><div class="tg-wrapper-layout tg-wrapper-brief"><div class="badge" style="display: inline-block; font-weight: bold;">
-[[Telegram]]
-</div>
-
-    </div></div>
-    <div class="tg-wrapper-layout tg-wrapper-body"><div class="tg-wrapper-layout tg-wrapper-body"><a target="_blank" href="https://t.me/rynif" title="Telegram PeerChannel handle: rynif" data-title="tg:rynif">&amp;&#39;a ::rynco::UntitledChannel</a> (<span class="tg-author">Rynco Maekawa</span>)
-      <div class="tg-involvement-layout"><div class="tg-involvement-layout"><div  class="tg-involvement-layout tg-involvement-type">
-      <span class="tg-involvement-type">[Re]</span>
-      </div><div class="tg-involvement-layout tg-involvement-body"><a target="_blank" href="https://t.me/rynif" title="Telegram PeerChannel handle: rynif" data-title="tg:rynif">&amp;&#39;a ::rynco::UntitledChannel</a> (<span class="tg-author">Rynco Maekawa</span>)
-
-    <span class="tg-timestamp">2026-12-07T18:20:22+08:00</span>
-
-    <div class="tg-white-space-preserve white-space-preserve tg-msg">还是很喜欢这句话。
-「AI 可以显著缩短从错误决策到灾难性交付的关键路径。」</div>
-      </div></div></div>
-      <div class="tg-involvement-layout"><div class="tg-involvement-layout"><div  class="tg-involvement-layout tg-involvement-type">
-      <span class="tg-involvement-type">[Re]</span>
-      </div><div class="tg-involvement-layout tg-involvement-body"><a target="_blank" href="https://t.me/rynif" title="Telegram PeerChannel handle: rynif" data-title="tg:rynif">&amp;&#39;a ::rynco::UntitledChannel</a> (<span class="tg-author">Rynco Maekawa</span>)
-
-    <span class="tg-timestamp">2026-12-11T12:25:00+08:00</span>
-
-    <div class="tg-white-space-preserve white-space-preserve tg-msg"><a href="https://cubk.cn/articles/stop-rewriting-minecraft-stuff-with-llm">https://cubk.cn/articles/stop-rewriting-minecraft-stuff-with-llm</a>
-非常羡慕作者的语言控制能力</div>
-      
-        <div class="tg-websummary-layout"><div class="tg-websummary-layout"><div class="tg-websummary-layout">
-          <a target="_blank" href="https://cubk.cn/articles/stop-rewriting-minecraft-stuff-with-llm">cubk&#39;s homepage</a>
-          <h6>别他妈使用 Rust 重写 Minecraft 的东西了</h6>
-          <p>评价 Core Swap 和 Horizon 两款屎</p>
-            <img loading="lazy" class="tg-img tg-photo" src="https://tien-kou-kari.github.io/misc/tg/media/m-5991255490324795195.png" title="Telegram wepbage media id 5991255490324795195" alt="A picture related to current telegram webpage message. No more alt detail for now." />
-        </div></div></div>
-      </div></div></div>
-
-    <span class="tg-timestamp">2026-12-20T21:40:42+08:00</span>
-
-    <div class="tg-white-space-preserve white-space-preserve tg-msg"><a href="https://github.com/pashippercode/README.MaDe">https://github.com/pashippercode/README.MaDe</a>
-我们现在有 CUBK Skill 了</div>
-      
-        <div class="tg-websummary-layout"><div class="tg-websummary-layout"><div class="tg-websummary-layout">
-          <a target="_blank" href="https://github.com/pashippercode/README.MaDe">GitHub</a>
-          <h6>GitHub - pashippercode/README.MaDe: cubk skill generated with 101.0000% AI</h6>
-          <p>cubk skill generated with 101.0000% AI. Contribute to pashippercode/README.MaDe development by creating an account on GitHub.</p>
-            <img loading="lazy" class="tg-img tg-photo" src="https://tien-kou-kari.github.io/misc/tg/media/m-5855972653385060502.png" title="Telegram wepbage media id 5855972653385060502" alt="A picture related to current telegram webpage message. No more alt detail for now." />
-        </div></div></div>
-    </div></div>
-  </div>
-
-
-</div>
-
-  </div>
-</div>
-        ]]></description>
-      </item>
-      <item>
-        <title>Tien-kou - 2026-12-20_21.40.39</title>
-        <link>https://tien-kou-kari.github.io/SlipBox/2026-12-20_21.40.39</link>
-        <guid isPermaLink="false">tien-kou-https://tien-kou-kari.github.io/-e1-guarded/SlipBox/2026-12-20_21.40.39</guid>
-        <pubDate>Sun, 20 Dec 2026 21:40:39 +0800</pubDate>
-        <description><![CDATA[
-
-
-<div class="sole-content-wrapper">
-  <div class="principal-content">
-<div class="lang-wrapper" lang="zh-Hans"><blockquote>
-<p>Governments of the Industrial World, you weary giants of flesh and steel, I come from Cyberspace, the new home of Mind. On behalf of the future, I ask you of the past to leave us alone. You are not welcome among us. You have no sovereignty where we gather.</p>
-<p>We have no elected government, nor are we likely to have one, so I address you with no greater authority than that with which liberty itself always speaks. I declare the global social space we are building to be naturally independent of the tyrannies you seek to impose on us. You have no moral right to rule us nor do you possess any methods of enforcement we have true reason to fear.</p>
-</blockquote>
-<p>-- <a href="https://www.eff.org/cyberspace-independence" target="_blank"><em>A Declaration of the Independence of Cyberspace</em></a></p>
-<blockquote>
-<p>A specter is haunting the modern world, the specter of crypto anarchy.</p>
-<p>Computer technology is on the verge of providing the ability for individuals and groups to communicate and interact with each other in a totally anonymous manner. Two persons may exchange messages, conduct business, and negotiate electronic contracts without ever knowing the True Name, or legal identity, of the other. Interactions over networks will be untraceable, via extensive re-routing of encrypted packets and tamper-proof boxes which implement cryptographic protocols with nearly perfect assurance against any tampering. Reputations will be of central importance, far more important in dealings than even the credit ratings of today. These developments will alter completely the nature of government regulation, the ability to tax and control economic interactions, the ability to keep information secret, and will even alter the nature of trust and reputation.</p>
-</blockquote>
-<p>-- <a href="https://nakamotoinstitute.org/library/crypto-anarchist-manifesto/" target="_blank"><em>The Crypto Anarchist Manifesto</em></a></p>
-<p>2026的今日必须再次播发</p>
 
 
 </div>

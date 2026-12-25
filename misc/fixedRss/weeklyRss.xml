@@ -6,6 +6,422 @@
     <atom:link href="https://tien-kou-kari.github.io/rss?feedTitle=Tien-kou+Weekly&amp;periodType=fixedMinutes&amp;periodNumParam=10080&amp;periodDateParam=2000-01-01T06%3A30%3A00%2B08%3A00&amp;spec=flow&amp;isStaticGen302Target=1" rel="self" type="application/rss+xml" />
     <description>Tien-kou Weekly No Tags: Noise, Silence Ancestors: misc/, SlipBox/, TheDesk/</description>
       <item>
+        <title>Tien-kou Weekly 2026-12-19T06:30:00+08:00</title>
+        <link>https://tien-kou-kari.github.io</link>
+        <guid isPermaLink="false">tien-kou-https://tien-kou-kari.github.io/-e1-fixedMinutes-2026-12-19T06:30:00+08:00</guid>
+        <pubDate>Sat, 19 Dec 2026 06:30:00 +0800</pubDate>
+        <description><![CDATA[
+<div class="one-in-seq-wrapper">
+    <div class="one-in-seq asset-info-line"><a target="_blank" class="secondary" href="https://tien-kou-kari.github.io/misc/tg/2026-12-25">misc/tg/2026-12-25</a> / <a href="https://tien-kou-kari.github.io/misc/tg/2026-12-25/2026-12-25_21.50.00">2026-12-25_21.50.00</a> <span>2026-12-25 21:50:00 UTC+8</span></div>
+    <div class="one-in-seq principal-content">
+<div class="lang-wrapper" lang="zh-Hans">
+
+  <div class="tg-wrapper-layout">
+    <div class="tg-wrapper-layout tg-wrapper-brief"><div class="tg-wrapper-layout tg-wrapper-brief"><div class="badge" style="display: inline-block; font-weight: bold;">
+[[Telegram]]
+</div>
+
+    </div></div>
+    <div class="tg-wrapper-layout tg-wrapper-body"><div class="tg-wrapper-layout tg-wrapper-body"><a target="_blank" href="https://t.me/outvivid" title="Telegram PeerChannel handle: outvivid" data-title="tg:outvivid">层叠 - The Cascading</a>
+
+    <span class="tg-timestamp">2026-12-25T12:44:47+08:00</span>
+
+    <div class="tg-white-space-preserve white-space-preserve tg-msg">🔴 ZeroTier 被骇，QEMU 虚拟机逃逸，anacron 后门。
+
+- ZeroTier 发现被骇，并建议用户重建网络和重置 MFA 等。 [1]
+- QEMU 虚拟机提权/逃逸漏洞。 (CVE-2026-137688) [2]
+  - 影响 5.1 或更新版本，包括 Proxmox VE/Debian/Ubuntu/Alma Linux 等发行版。
+  - PVE 有个 fix 是 11.1.3-7 [4]；其它发行版尚未发布修复。
+- anacron 被注入可用于提权执行特定脚本的后门。修复于 2.3-53.1。 (CVE-2026-159651) [3]
+  - 影响 2.3-46 至 2.3-53 版本，包括 Debian Testing/Ubuntu 26.10/Kali 等发行版。
+
+1. <a href="https://status.zerotier.com/posts/details/PEAUZTB">status.zerotier.com/~</a>
+2. <a href="https://gitlab.com/qemu-project/qemu/-/work_items/4940">gl:qemu-project/qemu#4940</a>
+3. <a href="http://openwall.com/lists/oss-security/2026/12/24/12">openwall.com/~</a>
+4. <a href="https://forum.proxmox.com/threads/cve-2026-137688-any-eta-for-a-patched-pve-qemu-kvm-package.188223/page-2#post-879031">forum.proxmox.com/~</a>
+
+linksrc: <a href="https://t.me/bupt_moe/2967">https://t.me/bupt_moe/2967</a>
+linksrc: <a href="https://t.me/hatschannel/7705">https://t.me/hatschannel/7705</a>
+
+#ZeroTier #QEMU #Anacron</div>
+      
+        <div class="tg-websummary-layout"><div class="tg-websummary-layout"><div class="tg-websummary-layout">
+          <a target="_blank" href="https://status.zerotier.com/posts/details/PEAUZTB"></a>
+          <h6></h6>
+          <p></p>
+        </div></div></div>
+    </div></div>
+  </div>
+
+
+</div>
+</div>
+</div>
+
+<hr class="sep-in-seq"><div class="one-in-seq-wrapper">
+    <div class="one-in-seq asset-info-line"><a target="_blank" class="secondary" href="https://tien-kou-kari.github.io/misc/tg/2026-12-25">misc/tg/2026-12-25</a> / <a href="https://tien-kou-kari.github.io/misc/tg/2026-12-25/2026-12-25_21.49.56">2026-12-25_21.49.56</a> <span>2026-12-25 21:49:56 UTC+8</span></div>
+    <div class="one-in-seq principal-content">
+<div class="lang-wrapper" lang="zh-Hans">
+
+  <div class="tg-wrapper-layout">
+    <div class="tg-wrapper-layout tg-wrapper-brief"><div class="tg-wrapper-layout tg-wrapper-brief"><div class="badge" style="display: inline-block; font-weight: bold;">
+[[Telegram]]
+</div>
+
+    </div></div>
+    <div class="tg-wrapper-layout tg-wrapper-body"><div class="tg-wrapper-layout tg-wrapper-body"><a target="_blank" href="https://t.me/ce_observe" title="Telegram PeerChannel handle: ce_observe" data-title="tg:ce_observe">每日消费电子观察</a> (<span class="tg-author">horo</span>)
+
+    <span class="tg-timestamp">2026-12-25T17:17:43+08:00</span>
+
+    <div class="tg-white-space-preserve white-space-preserve tg-msg">韩国拟扩展数字“橡皮擦”，协助年轻人删除父母“晒娃”痕迹 
+
+<a href="https://m.ithome.com/html/1047573.htm">https://m.ithome.com/html/1047573.htm</a></div>
+      
+        <div class="tg-websummary-layout"><div class="tg-websummary-layout"><div class="tg-websummary-layout">
+          <a target="_blank" href="https://m.ithome.com/html/1047573.htm">Ithome</a>
+          <h6>韩国拟扩展数字“橡皮擦”，协助年轻人删除父母“晒娃”痕迹 - IT之家</h6>
+          <p>韩国拟扩大数字橡皮擦服务范围，30 岁以下人群可申请删除父母早年发布的“晒娃”内容，相关法规也将同步修订以完善未成年人数字被遗忘权。#韩国数字橡皮擦#</p>
+        </div></div></div>
+    </div></div>
+  </div>
+
+
+</div>
+</div>
+</div>
+
+<hr class="sep-in-seq"><div class="one-in-seq-wrapper">
+    <div class="one-in-seq asset-info-line"><a target="_blank" class="secondary" href="https://tien-kou-kari.github.io/misc/tg/2026-12-25">misc/tg/2026-12-25</a> / <a href="https://tien-kou-kari.github.io/misc/tg/2026-12-25/2026-12-25_21.49.52">2026-12-25_21.49.52</a> <span>2026-12-25 21:49:52 UTC+8</span></div>
+    <div class="one-in-seq principal-content">
+<div class="lang-wrapper" lang="zh-Hans">
+
+  <div class="tg-wrapper-layout">
+    <div class="tg-wrapper-layout tg-wrapper-brief"><div class="tg-wrapper-layout tg-wrapper-brief"><div class="badge" style="display: inline-block; font-weight: bold;">
+[[Telegram]]
+</div>
+
+    </div></div>
+    <div class="tg-wrapper-layout tg-wrapper-body"><div class="tg-wrapper-layout tg-wrapper-body">Kunagisa labs
+    <div class="tg-msg-source-lv2">
+      <span class="tg-msg-source-lv2-explain">Forwarded from </span>
+          viilann 🎐
+    </div>
+
+    <span class="tg-timestamp">2026-12-25T21:48:35+08:00</span>
+
+    <div class="tg-white-space-preserve white-space-preserve tg-msg"><a href="https://t.me/noticeboardthings/6982">https://t.me/noticeboardthings/6982</a></div>
+      
+        <div class="tg-websummary-layout"><div class="tg-websummary-layout"><div class="tg-websummary-layout">
+          <a target="_blank" href="https://t.me/noticeboardthings/6982">Telegram</a>
+          <h6>布告栏上的贴纸</h6>
+          <p>#金融
+https://telegra.ph/中国的支付清算体系是怎么玩的-07-19
+#好</p>
+        </div></div></div>
+    </div></div>
+  </div>
+
+
+</div>
+</div>
+</div>
+
+<hr class="sep-in-seq"><div class="one-in-seq-wrapper">
+    <div class="one-in-seq asset-info-line"><a target="_blank" class="secondary" href="https://tien-kou-kari.github.io/SlipBox">SlipBox</a> / <a href="https://tien-kou-kari.github.io/SlipBox/2026-12-24_22.06.17">2026-12-24_22.06.17</a> <span>2026-12-24 22:06:17 UTC+8</span></div>
+    <div class="one-in-seq principal-content">
+<div class="lang-wrapper" lang="zh-Hans"><p>转载 <a href="https://blog.yitianshijie.net/2026/12/12/6200/" target="_blank">https://blog.yitianshijie.net/2026/12/12/6200/</a></p>
+<p>@yllan，<a href="https://twitter.com/yllan/status/1017406951896973312" target="_blank">二零一八</a>：</p>
+<blockquote>
+<p>十年前的我會想買台嶄新的 MacBook Pro 好好犒賞自己爽一下。現在？也許沒那麼簡單了。我想要一個有希望的社會、環境可以生活在裡面。</p>
+</blockquote>
+<p>Cory Dransfeldt，<a href="https://www.coryd.dev/posts/2026/im-not-excited-about-tech-anymore" target="_blank">二零二六</a>：</p>
+<blockquote>
+<p>新技術已不再令我興奮......我不在乎自動駕駛。我更願意看到的士司機開的士能討到生活。我更願意把投資導向公共交通和基礎設施；我不在乎摺疊手機。我有一支屏幕足夠好用的普通手機......我不需要加密貨幣......我不在乎社交平台或短影片......我不在乎妳的 AI 研究......家電不需要連互聯網......汽車不應該有訂閱制服務。</p>
+<p>......</p>
+<p>所以我爲什麼而興奮？大體是穩定的、沉悶的東西。開放協議、標準，以及其它經歷了時間考驗的東西。我喜歡電郵。我喜歡 RSS。我喜歡 API 與軟件工具整合。我喜歡去中心化的社交平台。我喜歡只把一件事做好的工具。比如？比如這些：</p>
+</blockquote>
+<p>Related: I'm not excited about tech anymore • Cory Dransfeldt - <a href="https://www.coryd.dev/posts/2026/im-not-excited-about-tech-anymore" target="_blank">https://www.coryd.dev/posts/2026/im-not-excited-about-tech-anymore</a></p>
+<p>一些小SocDem思想</p>
+
+
+</div>
+</div>
+</div>
+
+<hr class="sep-in-seq"><div class="one-in-seq-wrapper">
+    <div class="one-in-seq asset-info-line"><a target="_blank" class="secondary" href="https://tien-kou-kari.github.io/SlipBox">SlipBox</a> / <a href="https://tien-kou-kari.github.io/SlipBox/2026-12-24_00.39.05">2026-12-24_00.39.05</a> <span>2026-12-24 00:39:05 UTC+8</span></div>
+    <div class="one-in-seq principal-content">
+<div class="lang-wrapper" lang="zh-Hans"><p>解决鬼畜区近20年的未解之谜——老外在哪里争夺金坷垃？_哔哩哔哩_bilibili <a href="https://www.bilibili.com/video/BV1kDUrzFENB/" target="_blank">https://www.bilibili.com/video/BV1kDUrzFENB/</a></p>
+<p>天哪</p>
+
+
+</div>
+</div>
+</div>
+
+<hr class="sep-in-seq"><div class="one-in-seq-wrapper">
+    <div class="one-in-seq asset-info-line"><a target="_blank" class="secondary" href="https://tien-kou-kari.github.io/misc/tg/2026-12-23">misc/tg/2026-12-23</a> / <a href="https://tien-kou-kari.github.io/misc/tg/2026-12-23/2026-12-23_08.59.06">2026-12-23_08.59.06</a> <span>2026-12-23 08:59:06 UTC+8</span></div>
+    <div class="one-in-seq principal-content">
+<div class="lang-wrapper" lang="zh-Hans">
+
+  <div class="tg-wrapper-layout">
+    <div class="tg-wrapper-layout tg-wrapper-brief"><div class="tg-wrapper-layout tg-wrapper-brief"><div class="badge" style="display: inline-block; font-weight: bold;">
+[[Telegram]]
+</div>
+
+    </div></div>
+    <div class="tg-wrapper-layout tg-wrapper-body"><div class="tg-wrapper-layout tg-wrapper-body"><a target="_blank" href="https://t.me/zhihu_bazaar" title="Telegram PeerChannel handle: zhihu_bazaar" data-title="tg:zhihu_bazaar">知乎大巴扎</a>
+
+    <span class="tg-timestamp">2026-12-22T23:52:27+08:00</span>
+
+    <div class="tg-white-space-preserve white-space-preserve tg-msg"><a href="https://telegra.ph/上海交通委称新规后运力供应基本充足市民却反馈打车难市民体感和监控数据为什么有这么大的差异-12-22-2">上海交通委称新规后运力供应基本充足，市民却反馈打车难，市民体感和监控数据为什么有这么大的差异？</a> | <a href="https://www.zhihu.com/question/2118300180588131292/answer/2118840352987731411">原文</a></div>
+      
+        <div class="tg-websummary-layout"><div class="tg-websummary-layout"><div class="tg-websummary-layout">
+          <a target="_blank" href="https://telegra.ph/%E4%B8%8A%E6%B5%B7%E4%BA%A4%E9%80%9A%E5%A7%94%E7%A7%B0%E6%96%B0%E8%A7%84%E5%90%8E%E8%BF%90%E5%8A%9B%E4%BE%9B%E5%BA%94%E5%9F%BA%E6%9C%AC%E5%85%85%E8%B6%B3%E5%B8%82%E6%B0%91%E5%8D%B4%E5%8F%8D%E9%A6%88%E6%89%93%E8%BD%A6%E9%9A%BE%E5%B8%82%E6%B0%91%E4%BD%93%E6%84%9F%E5%92%8C%E7%9B%91%E6%8E%A7%E6%95%B0%E6%8D%AE%E4%B8%BA%E4%BB%80%E4%B9%88%E6%9C%89%E8%BF%99%E4%B9%88%E5%A4%A7%E7%9A%84%E5%B7%AE%E5%BC%82-12-22-2">Telegraph</a>
+          <h6>上海交通委称新规后运力供应基本充足，市民却反馈打车难，市民体感和监控数据为什么有这么大的差异？</h6>
+          <p>意外（或者不意外？）地，恁乎所有高赞回答中——无论持何种观点——就没有梳理本次事件的来龙去脉者。笔者因为对城市公共交通的个人兴趣，以及在抖音快手等所谓“下沉平台”上对相关的动态的长期关注，在此进行一个简单的梳理。故而这篇回答不可避免地掺杂了笔者的主观偏见和“身边统计学”，但，或许有总比没有好。 首先交代一下上海网约车问题的背景：和内地乃至全世界多数城市一样，在以Uber、滴滴为代表的网约车平台“横空出世”前，上海对巡游出租车的总量进行管制。出租车牌照主要由强生、大众等地方国企出租车公司所拥有，后者将出租车承包给个体司机运营，承担培训、管理职责并收取费用（俗称“份子钱”）。在前网约车时代，虽然不可避免地存在从业人员良莠不齐的问题，亦无法彻底杜绝一些惯性问题（拒载，绕路，计价器作弊（在上海俗称“小马达”）等），但总体而言上海的出租车行业在内地城市中的口碑较好。 这种良好的口碑的另一面是严苛的准入门槛——早在1995年版本的《上海市出租汽车管理条例》即要求从业人员具备本地户籍——彼时的上海户籍比当前更为稀缺；以及高度管制的牌照背后高昂的费用，在当时即有“开一个月出租车半个月给出租车公司打工交份子钱”的说法。尽管如…</p>
+        </div></div></div>
+    </div></div>
+  </div>
+
+
+</div>
+</div>
+</div>
+
+<hr class="sep-in-seq"><div class="one-in-seq-wrapper">
+    <div class="one-in-seq asset-info-line"><a target="_blank" class="secondary" href="https://tien-kou-kari.github.io/misc/tg/2026-12-22">misc/tg/2026-12-22</a> / <a href="https://tien-kou-kari.github.io/misc/tg/2026-12-22/2026-12-22_21.03.37">2026-12-22_21.03.37</a> <span>2026-12-22 21:03:37 UTC+8</span></div>
+    <div class="one-in-seq principal-content">
+<div class="lang-wrapper" lang="zh-Hans"><p>……啥？？？</p>
+
+
+  <div class="tg-wrapper-layout">
+    <div class="tg-wrapper-layout tg-wrapper-brief"><div class="tg-wrapper-layout tg-wrapper-brief"><div class="badge" style="display: inline-block; font-weight: bold;">
+[[Telegram]]
+</div>
+
+    </div></div>
+    <div class="tg-wrapper-layout tg-wrapper-body"><div class="tg-wrapper-layout tg-wrapper-body"><a target="_blank" href="https://t.me/bupt_moe" title="Telegram PeerChannel handle: bupt_moe" data-title="tg:bupt_moe">bupt.moe</a>
+
+    <span class="tg-timestamp">2026-12-22T17:43:34+08:00</span>
+
+    <div class="tg-white-space-preserve white-space-preserve tg-msg">#security CVE-2026-110415
+BoringSSL 在解析多张证书时，如果 index 0 （叶证书）解析失败不会终止而是会继续运行循环，然后接受这张非法证书。此漏洞已在 iOS 27.3.1 / iPadOS 27.3.1 修复
+
+编者评论：onp还有这种漏洞的。
+
+<a href="https://www.supernetworks.org/pages/blog/never-a-boring-ssl">https://www.supernetworks.org/pages/blog/never-a-boring-ssl</a></div>
+    </div></div>
+  </div>
+
+
+</div>
+</div>
+</div>
+
+<hr class="sep-in-seq"><div class="one-in-seq-wrapper">
+    <div class="one-in-seq asset-info-line"><a target="_blank" class="secondary" href="https://tien-kou-kari.github.io/misc/tg/2026-12-22">misc/tg/2026-12-22</a> / <a href="https://tien-kou-kari.github.io/misc/tg/2026-12-22/2026-12-22_20.59.58">2026-12-22_20.59.58</a> <span>2026-12-22 20:59:58 UTC+8</span></div>
+    <div class="one-in-seq principal-content">
+<div class="lang-wrapper" lang="zh-Hans"><p>……啥？？</p>
+
+
+  <div class="tg-wrapper-layout">
+    <div class="tg-wrapper-layout tg-wrapper-brief"><div class="tg-wrapper-layout tg-wrapper-brief"><div class="badge" style="display: inline-block; font-weight: bold;">
+[[Telegram]]
+</div>
+
+    </div></div>
+    <div class="tg-wrapper-layout tg-wrapper-body"><div class="tg-wrapper-layout tg-wrapper-body"><a target="_blank" href="https://t.me/ce_observe" title="Telegram PeerChannel handle: ce_observe" data-title="tg:ce_observe">每日消费电子观察</a> (<span class="tg-author">无羽の翼 (｢ • ̀ω•́ )｢</span>)
+
+    <span class="tg-timestamp">2026-12-22T19:04:59+08:00</span>
+
+    <div class="tg-white-space-preserve white-space-preserve tg-msg">OpenWrt修复存在13年的高危漏洞：无需密码即可在路由器上执行root命令
+<a href="https://www.landian.news/archives/156453.html">https://www.landian.news/archives/156453.html</a></div>
+      
+        <div class="tg-websummary-layout"><div class="tg-websummary-layout"><div class="tg-websummary-layout">
+          <a target="_blank" href="https://landian.news/archives/156453.html">蓝点网</a>
+          <h6>OpenWrt修复存在13年的高危漏洞：无需密码即可在路由器上执行root命令</h6>
+          <p>#安全资讯 开源路由系统 OpenWrt 修复存在 13 年的漏洞，无需密码即可绕过验证并以 root 权限执行命令。该漏洞位于 L…</p>
+            <img loading="lazy" class="tg-img tg-photo" src="https://tien-kou-kari.github.io/misc/tg/media/m-5860804998399201704.png" title="Telegram wepbage media id 5860804998399201704" alt="A picture related to current telegram webpage message. No more alt detail for now." />
+        </div></div></div>
+    </div></div>
+  </div>
+
+
+</div>
+</div>
+</div>
+
+<hr class="sep-in-seq"><div class="one-in-seq-wrapper">
+    <div class="one-in-seq asset-info-line"><a target="_blank" class="secondary" href="https://tien-kou-kari.github.io/SlipBox">SlipBox</a> / <a href="https://tien-kou-kari.github.io/SlipBox/2026-12-21_23.05.25">2026-12-21_23.05.25</a> <span>2026-12-21 23:05:25 UTC+8</span></div>
+    <div class="one-in-seq principal-content">
+<div class="lang-wrapper" lang="zh-Hans"><p>以前经常奇怪为什么微博KOL的贴文及其他各路语料中偶见某些字是“康熙部首”（在特定的字体下，字形与更常见的Unicode汉字码的字形明显不同）。今天发现自己生成出来（用<code>auaggy.markdown-pdf-revived-3.0.1-universal</code>这个VSCode插件打印出来的，实际上等价于Chrome打印，用Chrome打印也可复现）的PDF就有可能导致这个问题。</p>
+<p>简单来说是如果打印时所用字体在汉字和康熙字母上的字形是一样的话（例如Noto Sans SC），生成的 PDF 的 ToUnicode 表和 ActualText 甚至有可能会 disagree on 一个字符是什么 Unicode 码。如果 PDF 阅读器取的是 ToUnicode 表就可能复制出个康熙部首来。</p>
+<p>之前有人研究过这个问题 <a href="https://github.com/typst/typst/issues/4582" target="_blank">[1]</a> <a href="https://zhuanlan.zhihu.com/p/704523436" target="_blank">[2]</a></p>
+
+
+</div>
+</div>
+</div>
+
+<hr class="sep-in-seq"><div class="one-in-seq-wrapper">
+    <div class="one-in-seq asset-info-line"><a target="_blank" class="secondary" href="https://tien-kou-kari.github.io/misc/tg/2026-12-20">misc/tg/2026-12-20</a> / <a href="https://tien-kou-kari.github.io/misc/tg/2026-12-20/2026-12-20_22.55.32">2026-12-20_22.55.32</a> <span>2026-12-20 22:55:32 UTC+8</span></div>
+    <div class="one-in-seq principal-content">
+<div class="lang-wrapper" lang="zh-Hans"><p>草草草草草草草草草</p>
+
+
+  <div class="tg-wrapper-layout">
+    <div class="tg-wrapper-layout tg-wrapper-brief"><div class="tg-wrapper-layout tg-wrapper-brief"><div class="badge" style="display: inline-block; font-weight: bold;">
+[[Telegram]]
+</div>
+
+    </div></div>
+    <div class="tg-wrapper-layout tg-wrapper-body"><div class="tg-wrapper-layout tg-wrapper-body"><a target="_blank" href="https://t.me/rynif" title="Telegram PeerChannel handle: rynif" data-title="tg:rynif">&amp;&#39;a ::rynco::UntitledChannel</a> (<span class="tg-author">Rynco Maekawa</span>)
+      <div class="tg-involvement-layout"><div class="tg-involvement-layout"><div  class="tg-involvement-layout tg-involvement-type">
+      <span class="tg-involvement-type">[Re]</span>
+      </div><div class="tg-involvement-layout tg-involvement-body"><a target="_blank" href="https://t.me/rynif" title="Telegram PeerChannel handle: rynif" data-title="tg:rynif">&amp;&#39;a ::rynco::UntitledChannel</a> (<span class="tg-author">Rynco Maekawa</span>)
+
+    <span class="tg-timestamp">2026-12-07T18:20:22+08:00</span>
+
+    <div class="tg-white-space-preserve white-space-preserve tg-msg">还是很喜欢这句话。
+「AI 可以显著缩短从错误决策到灾难性交付的关键路径。」</div>
+      </div></div></div>
+      <div class="tg-involvement-layout"><div class="tg-involvement-layout"><div  class="tg-involvement-layout tg-involvement-type">
+      <span class="tg-involvement-type">[Re]</span>
+      </div><div class="tg-involvement-layout tg-involvement-body"><a target="_blank" href="https://t.me/rynif" title="Telegram PeerChannel handle: rynif" data-title="tg:rynif">&amp;&#39;a ::rynco::UntitledChannel</a> (<span class="tg-author">Rynco Maekawa</span>)
+
+    <span class="tg-timestamp">2026-12-11T12:25:00+08:00</span>
+
+    <div class="tg-white-space-preserve white-space-preserve tg-msg"><a href="https://cubk.cn/articles/stop-rewriting-minecraft-stuff-with-llm">https://cubk.cn/articles/stop-rewriting-minecraft-stuff-with-llm</a>
+非常羡慕作者的语言控制能力</div>
+      
+        <div class="tg-websummary-layout"><div class="tg-websummary-layout"><div class="tg-websummary-layout">
+          <a target="_blank" href="https://cubk.cn/articles/stop-rewriting-minecraft-stuff-with-llm">cubk&#39;s homepage</a>
+          <h6>别他妈使用 Rust 重写 Minecraft 的东西了</h6>
+          <p>评价 Core Swap 和 Horizon 两款屎</p>
+            <img loading="lazy" class="tg-img tg-photo" src="https://tien-kou-kari.github.io/misc/tg/media/m-5991255490324795195.png" title="Telegram wepbage media id 5991255490324795195" alt="A picture related to current telegram webpage message. No more alt detail for now." />
+        </div></div></div>
+      </div></div></div>
+
+    <span class="tg-timestamp">2026-12-20T21:40:42+08:00</span>
+
+    <div class="tg-white-space-preserve white-space-preserve tg-msg"><a href="https://github.com/pashippercode/README.MaDe">https://github.com/pashippercode/README.MaDe</a>
+我们现在有 CUBK Skill 了</div>
+      
+        <div class="tg-websummary-layout"><div class="tg-websummary-layout"><div class="tg-websummary-layout">
+          <a target="_blank" href="https://github.com/pashippercode/README.MaDe">GitHub</a>
+          <h6>GitHub - pashippercode/README.MaDe: cubk skill generated with 101.0000% AI</h6>
+          <p>cubk skill generated with 101.0000% AI. Contribute to pashippercode/README.MaDe development by creating an account on GitHub.</p>
+            <img loading="lazy" class="tg-img tg-photo" src="https://tien-kou-kari.github.io/misc/tg/media/m-5855972653385060502.png" title="Telegram wepbage media id 5855972653385060502" alt="A picture related to current telegram webpage message. No more alt detail for now." />
+        </div></div></div>
+    </div></div>
+  </div>
+
+
+</div>
+</div>
+</div>
+
+<hr class="sep-in-seq"><div class="one-in-seq-wrapper">
+    <div class="one-in-seq asset-info-line"><a target="_blank" class="secondary" href="https://tien-kou-kari.github.io/SlipBox">SlipBox</a> / <a href="https://tien-kou-kari.github.io/SlipBox/2026-12-20_21.40.39">2026-12-20_21.40.39</a> <span>2026-12-20 21:40:39 UTC+8</span></div>
+    <div class="one-in-seq principal-content">
+<div class="lang-wrapper" lang="zh-Hans"><blockquote>
+<p>Governments of the Industrial World, you weary giants of flesh and steel, I come from Cyberspace, the new home of Mind. On behalf of the future, I ask you of the past to leave us alone. You are not welcome among us. You have no sovereignty where we gather.</p>
+<p>We have no elected government, nor are we likely to have one, so I address you with no greater authority than that with which liberty itself always speaks. I declare the global social space we are building to be naturally independent of the tyrannies you seek to impose on us. You have no moral right to rule us nor do you possess any methods of enforcement we have true reason to fear.</p>
+</blockquote>
+<p>-- <a href="https://www.eff.org/cyberspace-independence" target="_blank"><em>A Declaration of the Independence of Cyberspace</em></a></p>
+<blockquote>
+<p>A specter is haunting the modern world, the specter of crypto anarchy.</p>
+<p>Computer technology is on the verge of providing the ability for individuals and groups to communicate and interact with each other in a totally anonymous manner. Two persons may exchange messages, conduct business, and negotiate electronic contracts without ever knowing the True Name, or legal identity, of the other. Interactions over networks will be untraceable, via extensive re-routing of encrypted packets and tamper-proof boxes which implement cryptographic protocols with nearly perfect assurance against any tampering. Reputations will be of central importance, far more important in dealings than even the credit ratings of today. These developments will alter completely the nature of government regulation, the ability to tax and control economic interactions, the ability to keep information secret, and will even alter the nature of trust and reputation.</p>
+</blockquote>
+<p>-- <a href="https://nakamotoinstitute.org/library/crypto-anarchist-manifesto/" target="_blank"><em>The Crypto Anarchist Manifesto</em></a></p>
+<p>2026的今日必须再次播发</p>
+
+
+</div>
+</div>
+</div>
+
+<hr class="sep-in-seq"><div class="one-in-seq-wrapper">
+    <div class="one-in-seq asset-info-line"><a target="_blank" class="secondary" href="https://tien-kou-kari.github.io/misc/tg/2026-12-20">misc/tg/2026-12-20</a> / <a href="https://tien-kou-kari.github.io/misc/tg/2026-12-20/2026-12-20_21.27.19">2026-12-20_21.27.19</a> <span>2026-12-20 21:27:19 UTC+8</span></div>
+    <div class="one-in-seq principal-content">
+<div class="lang-wrapper" lang="zh-Hans">
+
+  <div class="tg-wrapper-layout">
+    <div class="tg-wrapper-layout tg-wrapper-brief"><div class="tg-wrapper-layout tg-wrapper-brief"><div class="badge" style="display: inline-block; font-weight: bold;">
+[[Telegram]]
+</div>
+
+    </div></div>
+    <div class="tg-wrapper-layout tg-wrapper-body"><div class="tg-wrapper-layout tg-wrapper-body"><a target="_blank" href="https://t.me/ohdonzsstuff" title="Telegram PeerChannel handle: ohdonzsstuff" data-title="tg:ohdonzsstuff">Oh DonZ&#39;s 灵车Stuff (已绝育)</a>
+    <div class="tg-msg-source-lv2">
+      <span class="tg-msg-source-lv2-explain">Sent by </span><a target="_blank" href="https://t.me/cnicatt" title="Telegram PeerChannel handle: cnicatt" data-title="tg:cnicatt">Avrova Cat（已绝育）</a>
+    </div> (<span class="tg-author">Avrova Cat（已绝育）</span>)
+
+    <span class="tg-timestamp">2026-12-20T17:00:43+08:00</span>
+
+    <div class="tg-white-space-preserve white-space-preserve tg-msg"><a href="https://zhuanlan.zhihu.com/p/2117737061851715321">https://zhuanlan.zhihu.com/p/2117737061851715321</a></div>
+      
+        <div class="tg-websummary-layout"><div class="tg-websummary-layout"><div class="tg-websummary-layout">
+          <a target="_blank" href="https://zhuanlan.zhihu.com/p/2117737061851715321"></a>
+          <h6></h6>
+          <p></p>
+        </div></div></div>
+    </div></div>
+  </div>
+
+
+</div>
+</div>
+</div>
+
+<hr class="sep-in-seq"><div class="one-in-seq-wrapper">
+    <div class="one-in-seq asset-info-line"><a target="_blank" class="secondary" href="https://tien-kou-kari.github.io/SlipBox">SlipBox</a> / <a href="https://tien-kou-kari.github.io/SlipBox/2026-12-20_10.55.32">2026-12-20_10.55.32</a> <span>2026-12-20 10:55:32 UTC+8</span></div>
+    <div class="one-in-seq principal-content">
+<div class="lang-wrapper" lang="zh-Hans"><p>发现我不能通过小红书搜索知道现在哪里在下雪。</p>
+<p>全是假的</p>
+
+
+</div>
+</div>
+</div>
+
+<hr class="sep-in-seq"><div class="one-in-seq-wrapper">
+    <div class="one-in-seq asset-info-line"><a target="_blank" class="secondary" href="https://tien-kou-kari.github.io/SlipBox">SlipBox</a> / <a href="https://tien-kou-kari.github.io/SlipBox/2026-12-19_19.58.40">2026-12-19_19.58.40</a> <span>2026-12-19 19:58:40 UTC+8</span></div>
+    <div class="one-in-seq principal-content">
+<div class="lang-wrapper" lang="zh-Hans"><p>Pangram Bounty Claimed - <a href="https://www.pangram.com/blog/false-positive-bounty-update-2026" target="_blank">https://www.pangram.com/blog/false-positive-bounty-update-2026</a></p>
+<p><a  target="_blank" href="https://tien-kou-kari.github.io/tag/FromHn" class="tag">#FromHn</a> 为Pangram这个GenAI/LLM生成的文本检测服务找可确认的假阳性的bounty（里面有提到上一个发现的样本是Tao Lin的一首诗，非常有趣！）</p>
+
+
+</div>
+</div>
+</div>
+
+<hr class="sep-in-seq"><div class="one-in-seq-wrapper">
+    <div class="one-in-seq asset-info-line"><a target="_blank" class="secondary" href="https://tien-kou-kari.github.io/SlipBox">SlipBox</a> / <a href="https://tien-kou-kari.github.io/SlipBox/2026-12-19_19.40.05">2026-12-19_19.40.05</a> <span>2026-12-19 19:40:05 UTC+8</span></div>
+    <div class="one-in-seq principal-content">
+<div class="lang-wrapper" lang="zh-Hans"><p>“Reject all” didn’t stop tracking on popular websites where the click worked - <a href="https://opendingo.com/research/2026-11-popular-websites" target="_blank">https://opendingo.com/research/2026-11-popular-websites</a></p>
+<p><a  target="_blank" href="https://tien-kou-kari.github.io/tag/FromHn" class="tag">#FromHn</a> 哈哈，不会真有人信了吧🤡</p>
+
+
+</div>
+</div>
+</div>
+
+<hr class="sep-in-seq"><div class="one-in-seq-wrapper">
+    <div class="one-in-seq asset-info-line"><a target="_blank" class="secondary" href="https://tien-kou-kari.github.io/SlipBox">SlipBox</a> / <a href="https://tien-kou-kari.github.io/SlipBox/2026-12-19_13.20.27">2026-12-19_13.20.27</a> <span>2026-12-19 13:20:27 UTC+8</span></div>
+    <div class="one-in-seq principal-content">
+<div class="lang-wrapper" lang="zh-Hans"><p>Academic Conferences Are Overloaded. Peer Review Is Broken - <a href="https://rohan.padhye.org/posts/peer-review-is-broken.html" target="_blank">https://rohan.padhye.org/posts/peer-review-is-broken.html</a></p>
+<p><a  target="_blank" href="https://tien-kou-kari.github.io/tag/FromHn" class="tag">#FromHn</a></p>
+
+
+</div>
+</div>
+</div>
+
+        ]]></description>
+      </item>
+      <item>
         <title>Tien-kou Weekly 2026-12-12T06:30:00+08:00</title>
         <link>https://tien-kou-kari.github.io</link>
         <guid isPermaLink="false">tien-kou-https://tien-kou-kari.github.io/-e1-fixedMinutes-2026-12-12T06:30:00+08:00</guid>
@@ -740,90 +1156,6 @@ CVE-2026-142748 IIS/<a href="ASP.NET">ASP.NET</a> RCE
     <span class="tg-timestamp">2026-12-08T20:45:57+08:00</span>
 
     <div class="tg-white-space-preserve white-space-preserve tg-msg">神人，将近一年了fix这个，你不说大家都以为是feature，间接带动了一批tun、全局代理相关解决方案的普及</div>
-    </div></div>
-  </div>
-
-
-</div>
-</div>
-</div>
-
-<hr class="sep-in-seq"><div class="one-in-seq-wrapper">
-    <div class="one-in-seq asset-info-line"><a target="_blank" class="secondary" href="https://tien-kou-kari.github.io/misc/tg/2026-12-08">misc/tg/2026-12-08</a> / <a href="https://tien-kou-kari.github.io/misc/tg/2026-12-08/2026-12-08_20.43.38">2026-12-08_20.43.38</a> <span>2026-12-08 20:43:38 UTC+8</span></div>
-    <div class="one-in-seq principal-content">
-<div class="lang-wrapper" lang="zh-Hans">
-
-  <div class="tg-wrapper-layout">
-    <div class="tg-wrapper-layout tg-wrapper-brief"><div class="tg-wrapper-layout tg-wrapper-brief"><div class="badge" style="display: inline-block; font-weight: bold;">
-[[Telegram]]
-</div>
-
-    </div></div>
-    <div class="tg-wrapper-layout tg-wrapper-body"><div class="tg-wrapper-layout tg-wrapper-body">Hat&#39;s Public Chat
-    <div class="tg-msg-source-lv2">
-      <span class="tg-msg-source-lv2-explain">Forwarded from </span>
-          pass word
-    </div>
-
-    <span class="tg-timestamp">2026-12-08T20:43:09+08:00</span>
-
-    <div class="tg-white-space-preserve white-space-preserve tg-msg">神人，将近一年了fix这个，你不说大家都以为是feature，间接带动了一批tun、全局代理相关解决方案的普及</div>
-    </div></div>
-  </div>
-
-
-</div>
-</div>
-</div>
-
-<hr class="sep-in-seq"><div class="one-in-seq-wrapper">
-    <div class="one-in-seq asset-info-line"><a target="_blank" class="secondary" href="https://tien-kou-kari.github.io/misc/tg/2026-12-08">misc/tg/2026-12-08</a> / <a href="https://tien-kou-kari.github.io/misc/tg/2026-12-08/2026-12-08_20.42.34">2026-12-08_20.42.34</a> <span>2026-12-08 20:42:34 UTC+8</span></div>
-    <div class="one-in-seq principal-content">
-<div class="lang-wrapper" lang="zh-Hans"><p>。。。</p>
-
-
-  <div class="tg-wrapper-layout">
-    <div class="tg-wrapper-layout tg-wrapper-brief"><div class="tg-wrapper-layout tg-wrapper-brief"><div class="badge" style="display: inline-block; font-weight: bold;">
-[[Telegram]]
-</div>
-
-    </div></div>
-    <div class="tg-wrapper-layout tg-wrapper-body"><div class="tg-wrapper-layout tg-wrapper-body"><a target="_blank" href="https://t.me/laoself" title="Telegram PeerChannel handle: laoself" data-title="tg:laoself">Laoself 🫈</a>
-
-    <span class="tg-timestamp">2026-12-08T10:58:01+08:00</span>
-
-    <div class="tg-white-space-preserve white-space-preserve tg-msg">慢報：飛書裡的豆包工作icon又從抽象圖形變回豆姐了（</div>
-    </div></div>
-  </div>
-
-
-</div>
-</div>
-</div>
-
-<hr class="sep-in-seq"><div class="one-in-seq-wrapper">
-    <div class="one-in-seq asset-info-line"><a target="_blank" class="secondary" href="https://tien-kou-kari.github.io/misc/tg/2026-12-07">misc/tg/2026-12-07</a> / <a href="https://tien-kou-kari.github.io/misc/tg/2026-12-07/2026-12-07_21.25.24">2026-12-07_21.25.24</a> <span>2026-12-07 21:25:24 UTC+8</span></div>
-    <div class="one-in-seq principal-content">
-<div class="lang-wrapper" lang="zh-Hans">
-
-  <div class="tg-wrapper-layout">
-    <div class="tg-wrapper-layout tg-wrapper-brief"><div class="tg-wrapper-layout tg-wrapper-brief"><div class="badge" style="display: inline-block; font-weight: bold;">
-[[Telegram]]
-</div>
-
-    </div></div>
-    <div class="tg-wrapper-layout tg-wrapper-body"><div class="tg-wrapper-layout tg-wrapper-body">me
-
-    <span class="tg-timestamp">2026-12-07T21:25:21+08:00</span>
-
-    <div class="tg-white-space-preserve white-space-preserve tg-msg"><a href="https://developers.slashdot.org/story/26/12/06/0846243/the-last-human-release-of-sqlite">https://developers.slashdot.org/story/26/12/06/0846243/the-last-human-release-of-sqlite</a></div>
-      
-        <div class="tg-websummary-layout"><div class="tg-websummary-layout"><div class="tg-websummary-layout">
-          <a target="_blank" href="https://developers.slashdot.org/story/26/12/06/0846243/the-last-human-release-of-sqlite">developers.slashdot.org</a>
-          <h6>The Last Human Release of SQLite</h6>
-          <p>&#34;SQLite version 3.54.1, which is the last public release, was 100% human written,&#34; D. Richard Hipp tells HackerNoon. But &#34;That will be the last release like that.&#34; The bug reports come in all day now. They come in constantly, he says, and they keep coming while a man in his sixties sits in Charlott...</p>
-            <img loading="lazy" class="tg-img tg-photo" src="https://tien-kou-kari.github.io/misc/tg/media/m-532583839310607267.png" title="Telegram wepbage media id 532583839310607267" alt="A picture related to current telegram webpage message. No more alt detail for now." />
-        </div></div></div>
     </div></div>
   </div>
 
