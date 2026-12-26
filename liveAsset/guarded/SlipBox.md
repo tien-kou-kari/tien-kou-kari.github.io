@@ -450,3 +450,11 @@ Cory Dransfeldt，[二零二六](https://www.coryd.dev/posts/2026/im-not-excited
 Related: I'm not excited about tech anymore • Cory Dransfeldt - https://www.coryd.dev/posts/2026/im-not-excited-about-tech-anymore
 
 一些小SocDem思想
+
+2026-12-26 16:44:36 🌐第一新未来市｜身体检查ASMR🩺 https://www.bilibili.com/video/BV1izUSzzELF
+
+#TPOB
+
+<a tien-kou-marker-for-url-prefix-replace="1" href="/miscMedia/SlipBox_6h69dsjo_0_image.png" class="md-attach md-attach-img-link" target="_blank">
+            <img loading="lazy" tien-kou-marker-for-url-prefix-replace="1" src="/miscMedia/SlipBox_6h69dsjo_0_image.png" class="md-attach md-attach-img" alt="" title="" style="max-width: 20rem; max-height: 40rem;">
+        </a>
