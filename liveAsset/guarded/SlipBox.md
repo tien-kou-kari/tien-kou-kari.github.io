@@ -460,3 +460,13 @@ Related: I'm not excited about tech anymore • Cory Dransfeldt - https://www.co
 <a tien-kou-marker-for-url-prefix-replace="1" href="/miscMedia/SlipBox_s4helt8l_0_image.png" class="md-attach md-attach-img-link" target="_blank">
             <img loading="lazy" tien-kou-marker-for-url-prefix-replace="1" src="/miscMedia/SlipBox_s4helt8l_0_image.png" class="md-attach md-attach-img" alt="" title="" style="max-width: 20rem; max-height: 40rem;">
         </a>
+
+2026-12-27 19:53:52 > There is a saying in the military for situations like this: [embrace the suck](https://en.wiktionary.org/wiki/embrace_the_suck?ref=arslan.io). Wiktionary defines it as:
+>
+> > To consciously accept or appreciate something that is extremely unpleasant but unavoidable.
+>
+> I think that's where we are right now.
+
+https://arslan.io/2026/12/25/embrace-the-suck/
+
+#fhn
