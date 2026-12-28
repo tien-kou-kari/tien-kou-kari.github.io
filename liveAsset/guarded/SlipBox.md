@@ -470,3 +470,9 @@ Related: I'm not excited about tech anymore • Cory Dransfeldt - https://www.co
 https://arslan.io/2026/12/25/embrace-the-suck/
 
 #fhn
+
+2026-12-28 20:53:05 > “央视的春节晚会，才是中华民族最后形成的标志。”
+
+【睡前消息1149】2026年终回顾 （一）_哔哩哔哩_bilibili https://www.bilibili.com/video/BV1LS2EzyEKS/
+
+#NicheOpinion
