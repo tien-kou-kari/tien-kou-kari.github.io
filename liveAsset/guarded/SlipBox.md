@@ -476,3 +476,15 @@ https://arslan.io/2026/12/25/embrace-the-suck/
 【睡前消息1149】2026年终回顾 （一）_哔哩哔哩_bilibili https://www.bilibili.com/video/BV1LS2EzyEKS/
 
 #NicheOpinion
+
+2026-12-28 22:36:15 > **1st law of feed readers**: Thou shalt not have unread counts.
+>
+> [...]
+>
+> **2nd law of feed readers**: Thou shalt not show a flat list of all recent posts.
+>
+> [...]
+>
+> **4th law of feed readers**: Thou shalt be as engaging as the user wants you to be.
+
+Why people don't use RSS readers https://dynomight.net/feed-readers/
