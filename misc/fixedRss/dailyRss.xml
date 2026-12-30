@@ -6,6 +6,50 @@
     <atom:link href="https://tien-kou-kari.github.io/rss?feedTitle=Tien-kou+Daily&amp;periodType=fixedMinutes&amp;periodNumParam=1440&amp;periodDateParam=2000-01-01T06%3A30%3A00%2B08%3A00&amp;spec=flow&amp;isStaticGen302Target=1" rel="self" type="application/rss+xml" />
     <description>Tien-kou Daily No Tags: Noise, Silence Ancestors: misc/, SlipBox/, TheDesk/</description>
       <item>
+        <title>Tien-kou Daily 2026-12-30T06:30:00+08:00</title>
+        <link>https://tien-kou-kari.github.io</link>
+        <guid isPermaLink="false">tien-kou-https://tien-kou-kari.github.io/-e1-fixedMinutes-2026-12-30T06:30:00+08:00</guid>
+        <pubDate>Wed, 30 Dec 2026 06:30:00 +0800</pubDate>
+        <description><![CDATA[
+<div class="one-in-seq-wrapper">
+    <div class="one-in-seq asset-info-line"><a target="_blank" class="secondary" href="https://tien-kou-kari.github.io/misc/tg/2026-12-30">misc/tg/2026-12-30</a> / <a href="https://tien-kou-kari.github.io/misc/tg/2026-12-30/2026-12-30_22.07.24">2026-12-30_22.07.24</a> <span>2026-12-30 22:07:24 UTC+8</span></div>
+    <div class="one-in-seq principal-content">
+<div class="lang-wrapper" lang="zh-Hans"><p>笑死</p>
+
+
+  <div class="tg-wrapper-layout">
+    <div class="tg-wrapper-layout tg-wrapper-brief"><div class="tg-wrapper-layout tg-wrapper-brief"><div class="badge" style="display: inline-block; font-weight: bold;">
+[[Telegram]]
+</div>
+
+    </div></div>
+    <div class="tg-wrapper-layout tg-wrapper-body"><div class="tg-wrapper-layout tg-wrapper-body">2.5次元日常 🍉 (<span class="tg-author">☁️𝐄𝐥𝐯𝐢𝐧 𝐒𝐭𝐚𝐫𝐫𝐲☁️</span>)
+
+    <span class="tg-timestamp">2026-12-29T15:00:04+08:00</span>
+
+    <div class="tg-white-space-preserve white-space-preserve tg-msg"></div>
+      <img loading="lazy" class="tg-img tg-photo" src="https://tien-kou-kari.github.io/misc/tg/media/m-6170438339048183416.png" title="Telegram media id 6170438339048183416" alt="A picture from Telegram, related to current message. No more alt detail for now." />
+
+    <span class="tg-timestamp">2026-12-30T22:07:17+08:00</span>
+
+    <div class="tg-white-space-preserve white-space-preserve tg-msg"></div>
+      <img loading="lazy" class="tg-img tg-photo" src="https://tien-kou-kari.github.io/misc/tg/media/m-6170438339048183417.png" title="Telegram media id 6170438339048183417" alt="A picture from Telegram, related to current message. No more alt detail for now." />
+
+    <span class="tg-timestamp">2026-12-30T22:07:17+08:00</span>
+
+    <div class="tg-white-space-preserve white-space-preserve tg-msg">最不能穿越的世界观之爱回收回收xm3 xm4 xm5，一起交给师傅，然后鉴定结果出来3台设备全部型号不符，其中xm5是xm3，xm4是xm5，xm3是xm5</div>
+      <img loading="lazy" class="tg-img tg-photo" src="https://tien-kou-kari.github.io/misc/tg/media/m-6170438339048183418.png" title="Telegram media id 6170438339048183418" alt="A picture from Telegram, related to current message. No more alt detail for now." />
+    </div></div>
+  </div>
+
+
+</div>
+</div>
+</div>
+
+        ]]></description>
+      </item>
+      <item>
         <title>Tien-kou Daily 2026-12-28T06:30:00+08:00</title>
         <link>https://tien-kou-kari.github.io</link>
         <guid isPermaLink="false">tien-kou-https://tien-kou-kari.github.io/-e1-fixedMinutes-2026-12-28T06:30:00+08:00</guid>
@@ -455,26 +499,6 @@ BoringSSL 在解析多张证书时，如果 index 0 （叶证书）解析失败�
         </div></div></div>
     </div></div>
   </div>
-
-
-</div>
-</div>
-</div>
-
-        ]]></description>
-      </item>
-      <item>
-        <title>Tien-kou Daily 2026-12-21T06:30:00+08:00</title>
-        <link>https://tien-kou-kari.github.io</link>
-        <guid isPermaLink="false">tien-kou-https://tien-kou-kari.github.io/-e1-fixedMinutes-2026-12-21T06:30:00+08:00</guid>
-        <pubDate>Mon, 21 Dec 2026 06:30:00 +0800</pubDate>
-        <description><![CDATA[
-<div class="one-in-seq-wrapper">
-    <div class="one-in-seq asset-info-line"><a target="_blank" class="secondary" href="https://tien-kou-kari.github.io/SlipBox">SlipBox</a> / <a href="https://tien-kou-kari.github.io/SlipBox/2026-12-21_23.05.25">2026-12-21_23.05.25</a> <span>2026-12-21 23:05:25 UTC+8</span></div>
-    <div class="one-in-seq principal-content">
-<div class="lang-wrapper" lang="zh-Hans"><p>以前经常奇怪为什么微博KOL的贴文及其他各路语料中偶见某些字是“康熙部首”（在特定的字体下，字形与更常见的Unicode汉字码的字形明显不同）。今天发现自己生成出来（用<code>auaggy.markdown-pdf-revived-3.0.1-universal</code>这个VSCode插件打印出来的，实际上等价于Chrome打印，用Chrome打印也可复现）的PDF就有可能导致这个问题。</p>
-<p>简单来说是如果打印时所用字体在汉字和康熙字母上的字形是一样的话（例如Noto Sans SC），生成的 PDF 的 ToUnicode 表和 ActualText 甚至有可能会 disagree on 一个字符是什么 Unicode 码。如果 PDF 阅读器取的是 ToUnicode 表就可能复制出个康熙部首来。</p>
-<p>之前有人研究过这个问题 <a href="https://github.com/typst/typst/issues/4582" target="_blank">[1]</a> <a href="https://zhuanlan.zhihu.com/p/704523436" target="_blank">[2]</a></p>
 
 
 </div>
