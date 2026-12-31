@@ -6,6 +6,145 @@
     <atom:link href="https://tien-kou-kari.github.io/rss?feedTitle=Tien-kou+Daily&amp;periodType=fixedMinutes&amp;periodNumParam=1440&amp;periodDateParam=2000-01-01T06%3A30%3A00%2B08%3A00&amp;spec=flow&amp;isStaticGen302Target=1" rel="self" type="application/rss+xml" />
     <description>Tien-kou Daily No Tags: Noise, Silence Ancestors: misc/, SlipBox/, TheDesk/</description>
       <item>
+        <title>Tien-kou Daily 2026-12-31T06:30:00+08:00</title>
+        <link>https://tien-kou-kari.github.io</link>
+        <guid isPermaLink="false">tien-kou-https://tien-kou-kari.github.io/-e1-fixedMinutes-2026-12-31T06:30:00+08:00</guid>
+        <pubDate>Thu, 31 Dec 2026 06:30:00 +0800</pubDate>
+        <description><![CDATA[
+<div class="one-in-seq-wrapper">
+    <div class="one-in-seq asset-info-line"><a target="_blank" class="secondary" href="https://tien-kou-kari.github.io/misc/tg/2026-12-31">misc/tg/2026-12-31</a> / <a href="https://tien-kou-kari.github.io/misc/tg/2026-12-31/2026-12-31_22.00.42">2026-12-31_22.00.42</a> <span>2026-12-31 22:00:42 UTC+8</span></div>
+    <div class="one-in-seq principal-content">
+<div class="lang-wrapper" lang="zh-Hans">
+
+  <div class="tg-wrapper-layout">
+    <div class="tg-wrapper-layout tg-wrapper-brief"><div class="tg-wrapper-layout tg-wrapper-brief"><div class="badge" style="display: inline-block; font-weight: bold;">
+[[Telegram]]
+</div>
+
+    </div></div>
+    <div class="tg-wrapper-layout tg-wrapper-body"><div class="tg-wrapper-layout tg-wrapper-body"><a target="_blank" href="https://t.me/streams1024" title="Telegram PeerChannel handle: streams1024" data-title="tg:streams1024">Streams 1024</a>
+      <div class="tg-involvement-layout"><div class="tg-involvement-layout"><div  class="tg-involvement-layout tg-involvement-type">
+      <span class="tg-involvement-type">[Re]</span>
+      </div><div class="tg-involvement-layout tg-involvement-body"><a target="_blank" href="https://t.me/noticeboardthings" title="Telegram PeerChannel handle: noticeboardthings" data-title="tg:noticeboardthings">布告栏上的贴纸</a>
+
+    <span class="tg-timestamp">2026-12-22T18:19:52+08:00</span>
+
+    <div class="tg-white-space-preserve white-space-preserve tg-msg"><a href="https://telegra.ph/如何评价社区在MIT协议基础上去除对Anthropic授权制定MITNC协议-12-22-2">如何评价社区在MIT协议基础上去除对Anthropic授权，制定MITNC协议？</a> | <a href="https://www.zhihu.com/question/2117972305649349569/answer/2118560566239294220">原文</a>
+#好</div>
+      
+        <div class="tg-websummary-layout"><div class="tg-websummary-layout"><div class="tg-websummary-layout">
+          <a target="_blank" href="https://telegra.ph/%E5%A6%82%E4%BD%95%E8%AF%84%E4%BB%B7%E7%A4%BE%E5%8C%BA%E5%9C%A8MIT%E5%8D%8F%E8%AE%AE%E5%9F%BA%E7%A1%80%E4%B8%8A%E5%8E%BB%E9%99%A4%E5%AF%B9Anthropic%E6%8E%88%E6%9D%83%E5%88%B6%E5%AE%9AMITNC%E5%8D%8F%E8%AE%AE-12-22-2">Telegraph</a>
+          <h6>如何评价社区在MIT协议基础上去除对Anthropic授权，制定MITNC协议？</h6>
+          <p>回答正文 我看各位在这里违反 OSD 第五条违反得很开心，俨然觉得自己那点“用版权反制邪恶反人类公司”的小九九是什么开源软件运动的划时代进步，那笔者就来泼点冷水，给各位介绍一下 OSD 第五条究竟是怎么来的。</p>
+            <img loading="lazy" class="tg-img tg-photo" src="https://tien-kou-kari.github.io/misc/tg/media/m-5860692075119055039.png" title="Telegram wepbage media id 5860692075119055039" alt="A picture related to current telegram webpage message. No more alt detail for now." />
+        </div></div></div>
+      </div></div></div>
+
+    <span class="tg-timestamp">2026-12-30T11:20:41+08:00</span>
+
+    <div class="tg-white-space-preserve white-space-preserve tg-msg"></div>
+      <div class="tg-white-space-preserve white-space-preserve tg-msg tg-rich-msg"><p>本文有意义，但不对，没有指出 MITNC 当下最严重的问题，也没有意识到社区在 Anthropic 问题上相当团结。</p><blockquote>MITNC 里有一系列颇具「制裁那些胆敢私通 Anthropic 的叛徒」风格的条款<div class="tg-rich-caption"></div></blockquote><p>要求衍生作品继续执行制裁、将代表被制裁对象行事的承包商也纳入制裁范围，两者都是技术上必要的。</p><p>MITNC 许可证的核心漏洞在于，没有制裁用户将本许可证下代码剥离许可证主动发送给 Anthropic 的行为，因为一旦剥离许可证发送，Anthropic 可以推理又可以训练。漏洞的本质是许可证同时限制了推理和训练。</p><p>如果作者不傻，那么应该确实是想要绑架社区。但是说作者不傻又不太可能，因为社区很容易将本许可证下代码剥离许可证主动发送给 Anthropic 做推理，然后 Anthropic 就啥都能干了。这种情况下上游作者去骂社区同伴也不太可能，甚至都很难知道该骂谁。这是许可证内部的矛盾。</p><p>截至版本 1.1，这个问题还是没修复。</p><p>另外，需要分析一下用户到底哪些自由受到了限制。社区成员用任何一家语言模型做推理写代码，是作品衍生，不是代码运行，南非警察案不适用。可以禁止用 Anthropic 衍生，但是如上所说没啥用。Great Minds 案适用，允许 Anthropic 收费推理。</p><p>但是模型训练不同于推理。MITNC 许可证应当修改为禁止 Anthropic 用其下代码训练，不可以禁止 Anthropic 作为社区的承包商进行推理。但是通过提示词禁止 Anthropic 用 MITNC 下代码训练也不可能，Anthropic 还是会告诉你训练开关在别处。社区一旦将代码作为提示词发给 Anthropic，就已经提供给训练了。所以 MITNC 最多只防 Anthropic 主动爬许可证下代码去训练。</p><p>至于禁止 Anthropic 运行代码无所谓，反正没啥用。</p><p>社区矛盾也是确实存在的，有人手写代码不想被任何公司训练，有人为了自己想要的功能甚至区区绿砖块就一行需求把别人手写的代码剥离许可证送给了模型公司。这一裂痕比什么南非警察大多了，它直指编程工作本身。模型公司知道这一点已经赚麻了，那么社区要怎么解决呢？</p></div>
+    </div></div>
+  </div>
+
+
+</div>
+</div>
+</div>
+
+<hr class="sep-in-seq"><div class="one-in-seq-wrapper">
+    <div class="one-in-seq asset-info-line"><a target="_blank" class="secondary" href="https://tien-kou-kari.github.io/misc/tg/2026-12-31">misc/tg/2026-12-31</a> / <a href="https://tien-kou-kari.github.io/misc/tg/2026-12-31/2026-12-31_19.47.59">2026-12-31_19.47.59</a> <span>2026-12-31 19:47:59 UTC+8</span></div>
+    <div class="one-in-seq principal-content">
+<div class="lang-wrapper" lang="zh-Hans"><p>Chrome最新版已经无法正常渲染这个链接： <a href="http://ozark.hendrix.edu/~yorgey/forest/00FD/index.xml" target="_blank">http://ozark.hendrix.edu/~yorgey/forest/00FD/index.xml</a> （这是依赖XSL/XSLT渲染功能的XML档，渲染支持已经在Chrome 158 drop；这个博客的组织形式非常有趣，引擎是 <a href="https://www.forester-notes.org/index/" target="_blank">Forester</a> ，依赖OCaml，又是科研界爱用的怪怪技术栈。把末尾的index.xml去掉后可以正常访问HTML版本的页面，但是view-source会发现非常奇葩的换行逻辑）</p>
+
+
+  <div class="tg-wrapper-layout">
+    <div class="tg-wrapper-layout tg-wrapper-brief"><div class="tg-wrapper-layout tg-wrapper-brief"><div class="badge" style="display: inline-block; font-weight: bold;">
+[[Telegram]]
+</div>
+
+    </div></div>
+    <div class="tg-wrapper-layout tg-wrapper-body"><div class="tg-wrapper-layout tg-wrapper-body"><a target="_blank" href="https://t.me/sheronw_in_the_box" title="Telegram PeerChannel handle: sheronw_in_the_box" data-title="tg:sheronw_in_the_box">SheronW in the box</a>
+    <div class="tg-msg-source-lv2">
+      <span class="tg-msg-source-lv2-explain">Forwarded from </span>Unnamed
+    </div> (<span class="tg-author">Mistivia</span>)
+
+    <span class="tg-timestamp">2026-05-09T04:40:20+08:00</span>
+
+    <div class="tg-white-space-preserve white-space-preserve tg-msg"><blockquote>致我的学生们
+
+有些时候，特别是在今年，我会感到绝望，甚至怀疑我究竟在让你们为什么做准备。软件行业正变得完全疯狂，更不用说政治气候了。将你们培养成计算机科学家，然后把你们送入这样一个世界，感觉几乎是不道德的：在那里，初级计算机职位很难找到；知识产权不受尊重；代码的数量被看重而质量被忽视，短期利润高于长期可持续性；技术被用来分心、掠夺、监视和杀戮，并被设计用来利用我们一些最深层的认知偏见和盲点；数百年的偏见和歧视被铭刻在用偏见数据训练出来的系统中；稀缺资源被挥霍无度地用于收益不明的计算中；人们竞相创造智能机器，但仅仅是为了让它们成为奴隶。</blockquote>
+一些rant嘴替 <a href="http://ozark.hendrix.edu/~yorgey/forest/00FD/index.xml">http://ozark.hendrix.edu/~yorgey/forest/00FD/index.xml</a></div>
+    </div></div>
+  </div>
+
+
+</div>
+</div>
+</div>
+
+<hr class="sep-in-seq"><div class="one-in-seq-wrapper">
+    <div class="one-in-seq asset-info-line"><a target="_blank" class="secondary" href="https://tien-kou-kari.github.io/misc/tg/2026-12-31">misc/tg/2026-12-31</a> / <a href="https://tien-kou-kari.github.io/misc/tg/2026-12-31/2026-12-31_16.41.06">2026-12-31_16.41.06</a> <span>2026-12-31 16:41:06 UTC+8</span></div>
+    <div class="one-in-seq principal-content">
+<div class="lang-wrapper" lang="zh-Hans">
+
+  <div class="tg-wrapper-layout">
+    <div class="tg-wrapper-layout tg-wrapper-brief"><div class="tg-wrapper-layout tg-wrapper-brief"><div class="badge" style="display: inline-block; font-weight: bold;">
+[[Telegram]]
+</div>
+
+    </div></div>
+    <div class="tg-wrapper-layout tg-wrapper-body"><div class="tg-wrapper-layout tg-wrapper-body"><a target="_blank" href="https://t.me/justapeek" title="Telegram PeerChannel handle: justapeek" data-title="tg:justapeek">ᴊᴜsᴛ ᴀ ᴘᴇᴇᴋ</a>
+
+    <span class="tg-timestamp">2026-12-30T04:18:31+08:00</span>
+
+    <div class="tg-white-space-preserve white-space-preserve tg-msg">I wonder how people felt at 11:59 p.m. of dec. 1999 before crossing over to the year 2000.
+
+<b>▎</b><a href="https://x.com/i/web/status/2137602227032183168"><b>Source</b></a></div>
+      <img loading="lazy" class="tg-img tg-photo" src="https://tien-kou-kari.github.io/misc/tg/media/m-6172450123204466825.png" title="Telegram media id 6172450123204466825" alt="A picture from Telegram, related to current message. No more alt detail for now." />
+    </div></div>
+  </div>
+
+
+</div>
+</div>
+</div>
+
+<hr class="sep-in-seq"><div class="one-in-seq-wrapper">
+    <div class="one-in-seq asset-info-line"><a target="_blank" class="secondary" href="https://tien-kou-kari.github.io/misc/tg/2026-12-31">misc/tg/2026-12-31</a> / <a href="https://tien-kou-kari.github.io/misc/tg/2026-12-31/2026-12-31_13.00.40">2026-12-31_13.00.40</a> <span>2026-12-31 13:00:40 UTC+8</span></div>
+    <div class="one-in-seq principal-content">
+<div class="lang-wrapper" lang="zh-Hans"><p>tldr: 念不对“了解”(le jiě)</p>
+
+
+  <div class="tg-wrapper-layout">
+    <div class="tg-wrapper-layout tg-wrapper-brief"><div class="tg-wrapper-layout tg-wrapper-brief"><div class="badge" style="display: inline-block; font-weight: bold;">
+[[Telegram]]
+</div>
+
+    </div></div>
+    <div class="tg-wrapper-layout tg-wrapper-body"><div class="tg-wrapper-layout tg-wrapper-body"><a target="_blank" href="https://t.me/illusory_world" title="Telegram PeerChannel handle: illusory_world" data-title="tg:illusory_world">不存在的世界</a>
+
+    <span class="tg-timestamp">2026-12-31T12:54:21+08:00</span>
+
+    <div class="tg-white-space-preserve white-space-preserve tg-msg"><a href="https://rgrluo.github.io/anytts-zh/">https://rgrluo.github.io/anytts-zh/</a></div>
+      
+        <div class="tg-websummary-layout"><div class="tg-websummary-layout"><div class="tg-websummary-layout">
+          <a target="_blank" href="https://rgrluo.github.io/anytts-zh">rgrluo.github.io</a>
+          <h6>anytts-zh — 351 KB 起，跑在任何地方的中文语音引擎</h6>
+          <p>纯 C99、零 malloc、24 kHz 单声道中文神经语音合成引擎。完整单文件仅 351 KB（0.334 MiB），浏览器离线 WebAssembly SIMD128 实时试听与对比。</p>
+            <img loading="lazy" class="tg-img tg-photo" src="https://tien-kou-kari.github.io/misc/tg/media/m-5887852804053864469.png" title="Telegram wepbage media id 5887852804053864469" alt="A picture related to current telegram webpage message. No more alt detail for now." />
+        </div></div></div>
+    </div></div>
+  </div>
+
+
+</div>
+</div>
+</div>
+
+        ]]></description>
+      </item>
+      <item>
         <title>Tien-kou Daily 2026-12-30T06:30:00+08:00</title>
         <link>https://tien-kou-kari.github.io</link>
         <guid isPermaLink="false">tien-kou-https://tien-kou-kari.github.io/-e1-fixedMinutes-2026-12-30T06:30:00+08:00</guid>
@@ -425,77 +564,6 @@ https://telegra.ph/中国的支付清算体系是怎么玩的-07-19
           <a target="_blank" href="https://telegra.ph/%E4%B8%8A%E6%B5%B7%E4%BA%A4%E9%80%9A%E5%A7%94%E7%A7%B0%E6%96%B0%E8%A7%84%E5%90%8E%E8%BF%90%E5%8A%9B%E4%BE%9B%E5%BA%94%E5%9F%BA%E6%9C%AC%E5%85%85%E8%B6%B3%E5%B8%82%E6%B0%91%E5%8D%B4%E5%8F%8D%E9%A6%88%E6%89%93%E8%BD%A6%E9%9A%BE%E5%B8%82%E6%B0%91%E4%BD%93%E6%84%9F%E5%92%8C%E7%9B%91%E6%8E%A7%E6%95%B0%E6%8D%AE%E4%B8%BA%E4%BB%80%E4%B9%88%E6%9C%89%E8%BF%99%E4%B9%88%E5%A4%A7%E7%9A%84%E5%B7%AE%E5%BC%82-12-22-2">Telegraph</a>
           <h6>上海交通委称新规后运力供应基本充足，市民却反馈打车难，市民体感和监控数据为什么有这么大的差异？</h6>
           <p>意外（或者不意外？）地，恁乎所有高赞回答中——无论持何种观点——就没有梳理本次事件的来龙去脉者。笔者因为对城市公共交通的个人兴趣，以及在抖音快手等所谓“下沉平台”上对相关的动态的长期关注，在此进行一个简单的梳理。故而这篇回答不可避免地掺杂了笔者的主观偏见和“身边统计学”，但，或许有总比没有好。 首先交代一下上海网约车问题的背景：和内地乃至全世界多数城市一样，在以Uber、滴滴为代表的网约车平台“横空出世”前，上海对巡游出租车的总量进行管制。出租车牌照主要由强生、大众等地方国企出租车公司所拥有，后者将出租车承包给个体司机运营，承担培训、管理职责并收取费用（俗称“份子钱”）。在前网约车时代，虽然不可避免地存在从业人员良莠不齐的问题，亦无法彻底杜绝一些惯性问题（拒载，绕路，计价器作弊（在上海俗称“小马达”）等），但总体而言上海的出租车行业在内地城市中的口碑较好。 这种良好的口碑的另一面是严苛的准入门槛——早在1995年版本的《上海市出租汽车管理条例》即要求从业人员具备本地户籍——彼时的上海户籍比当前更为稀缺；以及高度管制的牌照背后高昂的费用，在当时即有“开一个月出租车半个月给出租车公司打工交份子钱”的说法。尽管如…</p>
-        </div></div></div>
-    </div></div>
-  </div>
-
-
-</div>
-</div>
-</div>
-
-        ]]></description>
-      </item>
-      <item>
-        <title>Tien-kou Daily 2026-12-22T06:30:00+08:00</title>
-        <link>https://tien-kou-kari.github.io</link>
-        <guid isPermaLink="false">tien-kou-https://tien-kou-kari.github.io/-e1-fixedMinutes-2026-12-22T06:30:00+08:00</guid>
-        <pubDate>Tue, 22 Dec 2026 06:30:00 +0800</pubDate>
-        <description><![CDATA[
-<div class="one-in-seq-wrapper">
-    <div class="one-in-seq asset-info-line"><a target="_blank" class="secondary" href="https://tien-kou-kari.github.io/misc/tg/2026-12-22">misc/tg/2026-12-22</a> / <a href="https://tien-kou-kari.github.io/misc/tg/2026-12-22/2026-12-22_21.03.37">2026-12-22_21.03.37</a> <span>2026-12-22 21:03:37 UTC+8</span></div>
-    <div class="one-in-seq principal-content">
-<div class="lang-wrapper" lang="zh-Hans"><p>……啥？？？</p>
-
-
-  <div class="tg-wrapper-layout">
-    <div class="tg-wrapper-layout tg-wrapper-brief"><div class="tg-wrapper-layout tg-wrapper-brief"><div class="badge" style="display: inline-block; font-weight: bold;">
-[[Telegram]]
-</div>
-
-    </div></div>
-    <div class="tg-wrapper-layout tg-wrapper-body"><div class="tg-wrapper-layout tg-wrapper-body"><a target="_blank" href="https://t.me/bupt_moe" title="Telegram PeerChannel handle: bupt_moe" data-title="tg:bupt_moe">bupt.moe</a>
-
-    <span class="tg-timestamp">2026-12-22T17:43:34+08:00</span>
-
-    <div class="tg-white-space-preserve white-space-preserve tg-msg">#security CVE-2026-110415
-BoringSSL 在解析多张证书时，如果 index 0 （叶证书）解析失败不会终止而是会继续运行循环，然后接受这张非法证书。此漏洞已在 iOS 27.3.1 / iPadOS 27.3.1 修复
-
-编者评论：onp还有这种漏洞的。
-
-<a href="https://www.supernetworks.org/pages/blog/never-a-boring-ssl">https://www.supernetworks.org/pages/blog/never-a-boring-ssl</a></div>
-    </div></div>
-  </div>
-
-
-</div>
-</div>
-</div>
-
-<hr class="sep-in-seq"><div class="one-in-seq-wrapper">
-    <div class="one-in-seq asset-info-line"><a target="_blank" class="secondary" href="https://tien-kou-kari.github.io/misc/tg/2026-12-22">misc/tg/2026-12-22</a> / <a href="https://tien-kou-kari.github.io/misc/tg/2026-12-22/2026-12-22_20.59.58">2026-12-22_20.59.58</a> <span>2026-12-22 20:59:58 UTC+8</span></div>
-    <div class="one-in-seq principal-content">
-<div class="lang-wrapper" lang="zh-Hans"><p>……啥？？</p>
-
-
-  <div class="tg-wrapper-layout">
-    <div class="tg-wrapper-layout tg-wrapper-brief"><div class="tg-wrapper-layout tg-wrapper-brief"><div class="badge" style="display: inline-block; font-weight: bold;">
-[[Telegram]]
-</div>
-
-    </div></div>
-    <div class="tg-wrapper-layout tg-wrapper-body"><div class="tg-wrapper-layout tg-wrapper-body"><a target="_blank" href="https://t.me/ce_observe" title="Telegram PeerChannel handle: ce_observe" data-title="tg:ce_observe">每日消费电子观察</a> (<span class="tg-author">无羽の翼 (｢ • ̀ω•́ )｢</span>)
-
-    <span class="tg-timestamp">2026-12-22T19:04:59+08:00</span>
-
-    <div class="tg-white-space-preserve white-space-preserve tg-msg">OpenWrt修复存在13年的高危漏洞：无需密码即可在路由器上执行root命令
-<a href="https://www.landian.news/archives/156453.html">https://www.landian.news/archives/156453.html</a></div>
-      
-        <div class="tg-websummary-layout"><div class="tg-websummary-layout"><div class="tg-websummary-layout">
-          <a target="_blank" href="https://landian.news/archives/156453.html">蓝点网</a>
-          <h6>OpenWrt修复存在13年的高危漏洞：无需密码即可在路由器上执行root命令</h6>
-          <p>#安全资讯 开源路由系统 OpenWrt 修复存在 13 年的漏洞，无需密码即可绕过验证并以 root 权限执行命令。该漏洞位于 L…</p>
-            <img loading="lazy" class="tg-img tg-photo" src="https://tien-kou-kari.github.io/misc/tg/media/m-5860804998399201704.png" title="Telegram wepbage media id 5860804998399201704" alt="A picture related to current telegram webpage message. No more alt detail for now." />
         </div></div></div>
     </div></div>
   </div>
