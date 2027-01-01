@@ -516,3 +516,7 @@ Why people don't use RSS readers https://dynomight.net/feed-readers/
 > 而且病人认为：承受这种痛苦不是自己决定的，而是家人决定的。要是让自己决定，宁可死也不受这罪!
 
 Renew: 流感下的北京中年 (2017)  https://zhuanlan.zhihu.com/p/33816766
+
+2027-01-01 22:11:12 Renew: 城堡的落成：上升通道即将关闭的中国社会 (2017)  https://mp.weixin.qq.com/s/QhJPoSHwfNTY3eg4VuVIcA
+
+<a tien-kou-marker-for-url-prefix-replace="1" href="/miscMedia/SlipBox_q5cqhsys_0_%E5%9F%8E%E5%A0%A1%E7%9A%84%E8%90%BD%E6%88%90%EF%BC%9A%E4%B8%8A%E5%8D%87%E9%80%9A%E9%81%93%E5%8D%B3%E5%B0%86%E5%85%B3%E9%97%AD%E7%9A%84%E4%B8%AD%E5%9B%BD%E7%A4%BE%E4%BC%9A%20(1_1_2027%2010%EF%BC%9A09%EF%BC%9A13%20PM)%20(1).html" class="md-attach md-attach-file-link" target="_blank">备份档</a>
